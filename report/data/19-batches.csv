@@ -1,0 +1,19 @@
+panel,case,plan,analysis,correlation,share_percent,runs
+correlation,batches of 10,broad,independent,0.0,94.95,2000
+correlation,batches of 10,broad,independent,0.02,92.6,2000
+correlation,batches of 10,broad,independent,0.1,83.7,2000
+correlation,batches of 10,broad,replayed,0.0,95.45,2000
+correlation,batches of 10,broad,replayed,0.02,94.5,2000
+correlation,batches of 10,broad,replayed,0.1,94.9,2000
+correlation,batches of 10,two-stage,independent,0.0,94.35,2000
+correlation,batches of 10,two-stage,independent,0.02,92.3,2000
+correlation,batches of 10,two-stage,independent,0.1,85.85,2000
+correlation,batches of 10,two-stage,replayed,0.0,94.85,2000
+correlation,batches of 10,two-stage,replayed,0.02,94.45,2000
+correlation,batches of 10,two-stage,replayed,0.1,95.5,2000
+failures,"one batch per tension, independent interval",broad,independent,0.1,54.6,2000
+failures,"one batch per tension, independent interval",two-stage,independent,0.1,61.7,2000
+failures,"real batches split into false ones, batch-aware",broad,replayed,0.1,58.8,1000
+failures,"real batches split into false ones, batch-aware",two-stage,replayed,0.1,59.7,1000
+failures,"twice the area, batch-aware",broad,replayed,0.1,78.6,1000
+failures,"twice the area, batch-aware",two-stage,replayed,0.1,93.9,1000

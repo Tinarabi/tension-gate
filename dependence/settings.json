@@ -1,0 +1,160 @@
+{
+ "study": "P098",
+ "area_nm2": 8.284,
+ "area_note": "generator value of the area, held fixed; midpoint offsets come from designs.offset(seed)",
+ "budget_records": 540,
+ "plans": [
+  "broad",
+  "two-stage"
+ ],
+ "analyses": [
+  "independent",
+  "replayed"
+ ],
+ "plan_settings": "frozen SETTING in batches.py",
+ "context": "Within one batch of m consecutive records at tension x, each record has marginal open probability p = truth(offset)(x) from designs.py.",
+ "conditions": [
+  {
+   "id": "C1",
+   "role": "easy control: no memory between records",
+   "records_per_batch": 10,
+   "model_formula": "Independent Bernoulli(p) records; batch labels as usual.",
+   "parameters": {}
+  },
+  {
+   "id": "C2",
+   "role": "borderline: weak short memory",
+   "records_per_batch": 10,
+   "model_formula": "Stationary two-state Markov chain within a batch, batches independent: r_eff = max(r, -min(p/(1-p), (1-p)/p)); P(Y1=1)=p; P(Y_j=1|Y_{j-1}=1)=p+r_eff*(1-p); P(Y_j=1|Y_{j-1}=0)=p*(1-r_eff).",
+   "parameters": {
+    "r": 0.073
+   }
+  },
+  {
+   "id": "C3",
+   "role": "strong short memory",
+   "records_per_batch": 10,
+   "model_formula": "Stationary two-state Markov chain within a batch, batches independent: r_eff = max(r, -min(p/(1-p), (1-p)/p)); P(Y1=1)=p; P(Y_j=1|Y_{j-1}=1)=p+r_eff*(1-p); P(Y_j=1|Y_{j-1}=0)=p*(1-r_eff).",
+   "parameters": {
+    "r": 0.43
+   }
+  },
+  {
+   "id": "C4",
+   "role": "latent autoregressive gating, short batches",
+   "records_per_batch": 5,
+   "model_formula": "Gaussian latent chain within a batch, batches independent: y_1~N(0,1); y_j=phi*y_{j-1}+sqrt(1-phi^2)*e_j, e_j~N(0,1); Y_j=1 if Phi(y_j)<p.",
+   "parameters": {
+    "phi": 0.62
+   }
+  },
+  {
+   "id": "C5",
+   "role": "reversal: alternating records, dependence below independence",
+   "records_per_batch": 10,
+   "model_formula": "Stationary two-state Markov chain within a batch, batches independent: r_eff = max(r, -min(p/(1-p), (1-p)/p)); P(Y1=1)=p; P(Y_j=1|Y_{j-1}=1)=p+r_eff*(1-p); P(Y_j=1|Y_{j-1}=0)=p*(1-r_eff).",
+   "parameters": {
+    "r": -0.23
+   }
+  },
+  {
+   "id": "C6",
+   "role": "mixed fast and slow memory",
+   "records_per_batch": 10,
+   "model_formula": "Two time scales within a batch, batches independent: a and b are stationary unit-variance Gaussian AR(1) chains with lag-one coefficients phi_slow and phi_fast; y_j=sqrt(w)*a_j+sqrt(1-w)*b_j; Y_j=1 if Phi(y_j)<p.",
+   "parameters": {
+    "w": 0.37,
+    "phi_slow": 0.96,
+    "phi_fast": 0.31
+   }
+  },
+  {
+   "id": "C7",
+   "role": "may vanish: stated batch independence is false",
+   "records_per_batch": 10,
+   "model_formula": "Midpoint wander across batches (batches NOT independent): within each stage, batches are acquired round-robin, one batch per tension in increasing tension, repeated until the stage is complete; batch index k runs over that order and continues into the next stage. u_1~N(0,1); u_k=psi*u_{k-1}+sqrt(1-psi^2)*e_k; records of batch k are independent Bernoulli(truth(offset+s*u_k)(x)). The target stays the nominal area.",
+   "parameters": {
+    "s": 0.83,
+    "psi": 0.87
+   }
+  }
+ ],
+ "seeds": [
+  305953,
+  306276,
+  333050,
+  333358,
+  351648,
+  361325,
+  363847,
+  379651,
+  382589,
+  412990,
+  446035,
+  449308,
+  460928,
+  467961,
+  473791,
+  475116,
+  484061,
+  489722,
+  499420,
+  499841,
+  503805,
+  508769,
+  514017,
+  515770,
+  520754,
+  521524,
+  562152,
+  587411,
+  627650,
+  661876,
+  662504,
+  667855,
+  676949,
+  719539,
+  720337,
+  730925,
+  738727,
+  753382,
+  757741,
+  763656,
+  765993,
+  766909,
+  771200,
+  779861,
+  781904,
+  801498,
+  806997,
+  826781,
+  827695,
+  856265,
+  859427,
+  880869,
+  888405,
+  894840,
+  897821,
+  905483,
+  906170,
+  931043,
+  938635,
+  970774,
+  977309,
+  994421,
+  996709,
+  998258
+ ],
+ "units": {
+  "area_nm2": "nm^2",
+  "tension": "mN/m",
+  "offset": "mN/m",
+  "s": "mN/m",
+  "r": "dimensionless lag-one correlation",
+  "phi": "dimensionless",
+  "psi": "dimensionless lag-one correlation between batches",
+  "w": "variance share",
+  "records": "count"
+ },
+ "reasons": "Varies the dependence structure at a fixed 540-record budget: a no-memory control, weak and strong Markov memory, latent autoregression with shorter batches, negative memory where conservative behaviour may reverse the effect, two time scales, and wander shared across batches that breaks the batch assumption behind the recommendation."
+}

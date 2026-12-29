@@ -1,0 +1,82 @@
+[
+ {
+  "condition": "C3",
+  "plan": "broad",
+  "analysis": "independent",
+  "runs": 2000,
+  "covered": 1608,
+  "study_share": 0.806640625,
+  "difference": -0.002640624999999952,
+  "difference_in_se": -0.21213434102970885
+ },
+ {
+  "condition": "C3",
+  "plan": "broad",
+  "analysis": "replayed",
+  "runs": 2000,
+  "covered": 1886,
+  "study_share": 0.94580078125,
+  "difference": -0.0028007812500000506,
+  "difference_in_se": -0.3887514702047504
+ },
+ {
+  "condition": "C3",
+  "plan": "two-stage",
+  "analysis": "independent",
+  "runs": 2000,
+  "covered": 1592,
+  "study_share": 0.83544921875,
+  "difference": -0.03944921874999996,
+  "difference_in_se": -3.2392288993955893
+ },
+ {
+  "condition": "C3",
+  "plan": "two-stage",
+  "analysis": "replayed",
+  "runs": 2000,
+  "covered": 1897,
+  "study_share": 0.95556640625,
+  "difference": -0.00706640624999999,
+  "difference_in_se": -1.0515773033553282
+ },
+ {
+  "condition": "C7",
+  "plan": "broad",
+  "analysis": "independent",
+  "runs": 2000,
+  "covered": 683,
+  "study_share": 0.333984375,
+  "difference": 0.007515625000000026,
+  "difference_in_se": 0.5054966645544773
+ },
+ {
+  "condition": "C7",
+  "plan": "broad",
+  "analysis": "replayed",
+  "runs": 2000,
+  "covered": 1394,
+  "study_share": 0.6962890625,
+  "difference": 0.0007109374999999529,
+  "difference_in_se": 0.04919392192572584
+ },
+ {
+  "condition": "C7",
+  "plan": "two-stage",
+  "analysis": "independent",
+  "runs": 2000,
+  "covered": 688,
+  "study_share": 0.34130859375,
+  "difference": 0.0026914062499999725,
+  "difference_in_se": 0.18038934355383568
+ },
+ {
+  "condition": "C7",
+  "plan": "two-stage",
+  "analysis": "replayed",
+  "runs": 2000,
+  "covered": 1391,
+  "study_share": 0.7041015625,
+  "difference": -0.008601562499999993,
+  "difference_in_se": -0.5969571191278453
+ }
+]

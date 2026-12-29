@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where should we sample?</title>
+<style>
+body{max-width:980px;color:#21324c;font:17px/1.5 system-ui;margin:1.6em auto;padding:0 12px}
+h1{font:2.2em Georgia;margin:.4em 0}
+a{color:#12685f}button,select{font:inherit;padding:.45em;color:inherit;background:white;border:1px solid #12685f}
+#stats{padding:10px;background:#edf5f4}
+figure{margin:0;overflow:auto}img{width:100%;min-width:670px}summary{cursor:pointer}
+</style>
+<h1>Where should we sample?</h1>
+<p>Choose nine tensions with 60 observations each. The two-state midpoint stays at 10 mN/m. Try a narrow scan and compare the fit with the range of plausible areas.</p>
+<label>Scan (mN/m)
+<select id="design">
+<option value="span">Span · 7.5 – 12.5</option>
+<option value="below">Below · 6 – 8.3</option>
+<option value="above">Above · 11.7 – 14</option>
+<option value="narrow">Narrow · 9.92 – 10.08</option>
+<option value="substate">Three states · 7.5 – 12.5</option>
+</select></label>
+<button id="reset">Reset</button>
+<p id="stats" aria-live="polite"></p>
+<figure tabindex="0"><img id="image" src="span.png" alt="Simulated conducting fraction and joint likelihood for the spanning design"></figure>
+<p>Orange points show simulated counts divided by 60. Peach marks the sampled range. Scroll across to inspect the 68% and 95% joint likelihood contours. The green envelope spans the outer contour’s interior.</p>
+<p id="note"></p>
+<a id="download" href="span.png" download>Save selected figure</a> · <a href="summary.csv" download>All recovery trials summarized</a>
+<script>
+const results={"span": {"tension": [7.5, 8.125, 8.75, 9.375, 10.0, 10.625, 11.25, 11.875, 12.5], "open": [0, 1, 1, 7, 33, 42, 55, 58, 60], "total": [60, 60, 60, 60, 60, 60, 60, 60, 60], "fit": {"area": 9.27445085728699, "energy": 22.69578211267933, "loss": 139.7735441258616, "low": 7.811102799131997, "high": 10.980075316819637, "slope_intercept_corr": -0.9969979776739363, "deviance": 8.13750615683125, "score_abs": 6.439293542825908e-15, "near_saturation": false}, "mc": {"success": 300, "failures": {}, "coverage": 0.94, "coverage_se": 0.013711309200802093, "bias_nm2": 0.07079405497640683, "width_nm2": 2.767403509380881, "median_deviance": 6.790550278823616, "above_deviance14": 0.043333333333333335}}, "below": {"tension": [6.0, 6.2875, 6.575, 6.862500000000001, 7.15, 7.4375, 7.7250000000000005, 8.012500000000001, 8.3], "open": [0, 0, 0, 0, 0, 1, 1, 2, 2], "total": [60, 60, 60, 60, 60, 60, 60, 60, 60], "fit": {"area": 8.839092221074962, "energy": 20.76060410585665, "loss": 28.673773694745137, "low": 2.506645965228912, "high": 18.552621985598023, "slope_intercept_corr": -0.9984918674222826, "deviance": 1.9289501758805727, "score_abs": 1.2197603403478678e-15, "near_saturation": true}, "mc": {"success": 272, "failures": {"separation": 23, "saturated": 2, "flat or reversed": 3}, "coverage": 0.8866666666666667, "coverage_se": 0.01830199341500709, "bias_nm2": 1.1325347322583785, "width_nm2": 21.926307737387546, "median_deviance": 4.029303089284824, "above_deviance14": 0.0}}, "above": {"tension": [11.7, 11.987499999999999, 12.274999999999999, 12.5625, 12.85, 13.1375, 13.425, 13.7125, 14.0], "open": [58, 60, 60, 60, 60, 59, 60, 60, 60], "total": [60, 60, 60, 60, 60, 60, 60, 60, 60], "fit": {"area": 6.249104926968712, "energy": 13.643679276632156, "loss": 17.21113449177443, "low": 0.0, "high": 17.715818124492152, "slope_intercept_corr": -0.9990091982254371, "deviance": 6.712970376744018, "score_abs": 1.4184522451583866e-14, "near_saturation": true}, "mc": {"success": 278, "failures": {"separation": 16, "flat or reversed": 4, "saturated": 2}, "coverage": 0.89, "coverage_se": 0.018064698539785637, "bias_nm2": 2.075609144084746, "width_nm2": 23.50171386363594, "median_deviance": 4.029303089284838, "above_deviance14": 0.0}}, "narrow": {"tension": [9.92, 9.94, 9.96, 9.98, 10.0, 10.02, 10.04, 10.06, 10.08], "open": [29, 26, 22, 21, 33, 25, 30, 29, 32], "total": [60, 60, 60, 60, 60, 60, 60, 60, 60], "fit": {"area": 9.523195964470021, "energy": 23.163460176781832, "loss": 371.3961476995373, "low": 0.0, "high": 23.200128938971194, "slope_intercept_corr": -0.9999867049923141, "deviance": 7.74168187142152, "score_abs": 2.220446049250313e-16, "near_saturation": false}, "mc": {"success": 261, "failures": {"flat or reversed": 39}, "coverage": 0.85, "coverage_se": 0.020615528128088305, "bias_nm2": 1.0869721220859447, "width_nm2": 22.16316264560235, "median_deviance": 6.153030999466296, "above_deviance14": 0.05}}, "substate": {"tension": [7.5, 8.125, 8.75, 9.375, 10.0, 10.625, 11.25, 11.875, 12.5], "open": [21, 22, 23, 44, 40, 47, 56, 58, 60], "total": [60, 60, 60, 60, 60, 60, 60, 60, 60], "fit": {"area": 3.6541875165323723, "energy": 7.6923578522619875, "loss": 255.18050892854814, "low": 2.9981112131726304, "high": 4.361603072598082, "slope_intercept_corr": -0.9902963883735126, "deviance": 18.30851868118077, "score_abs": 2.4842350399012503e-12, "near_saturation": false}, "mc": {"success": 300, "failures": {}, "coverage": 0.0, "coverage_se": 0.0, "bias_nm2": -4.476870597985602, "width_nm2": 1.4249056999355973, "median_deviance": 13.540237403863614, "above_deviance14": 0.46}}}
+const q=s=>document.querySelector(s)
+function draw(){
+ const name=q('#design').value, {fit:f,mc:m}=results[name]
+ q('#image').src=q('#download').href=name+'.png'
+ q('#image').alt='Simulated '+name+' design, fitted curve and likelihood'
+ q('#stats').textContent='Seed 0 · area '+f.area.toFixed(2)+' nm² · 95% profile ['+f.low.toFixed(2)+', '+f.high.toFixed(2)+'] nm² · slope/intercept correlation '+f.slope_intercept_corr.toFixed(5)+(f.near_saturation?' · near saturation':'')
+ q('#note').textContent='Over 300 simulations, '+(300-m.success)+' fits failed. '+(100*m.coverage).toFixed(1)+'% of runs yielded an interval containing '+(name==='substate'?'the fully open branch area. Both conducting states count as open, so the two-state target has changed.':'the generating area. Mean width among successes was '+m.width_nm2.toFixed(2)+' nm².')
+}
+q('#design').onchange=draw
+q('#reset').onclick=()=>{q('#design').value='span';draw()}
+draw()
+</script></html>

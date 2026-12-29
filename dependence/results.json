@@ -1,0 +1,1677 @@
+{
+ "source": "simulated",
+ "budget": 540,
+ "area_nm2": 8.284,
+ "runs": 2048,
+ "replays": 199,
+ "conditions": [
+  {
+   "id": "C1",
+   "role": "easy control: no memory between records",
+   "records_per_batch": 10,
+   "model_formula": "Independent Bernoulli(p) records; batch labels as usual.",
+   "parameters": {},
+   "correlation": {
+    "within": 0.0004796296296296138,
+    "between": 5.2444444444444445e-05
+   },
+   "reference_correlation": 0.0,
+   "plans": {
+    "broad": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1936,
+        "of": 2048,
+        "share": 0.9453125,
+        "low": 0.9345660573452028,
+        "high": 0.9547603988889806
+       },
+       "coverage_fitted": {
+        "count": 1936,
+        "of": 2048,
+        "share": 0.9453125,
+        "low": 0.9345660573452028,
+        "high": 0.9547603988889806
+       },
+       "too_high": 65,
+       "too_low": 47,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.0504263277618398,
+        "q90": 3.6452433053649873,
+        "q90_interval": [
+         3.606676914915729,
+         3.684795386625977
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.13057558272191433,
+        "median": 0.058662286239946404,
+        "of": 2048,
+        "se": 0.017954954889456295
+       },
+       "verdict": "passes"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1943,
+        "of": 2048,
+        "share": 0.94873046875,
+        "low": 0.9382731551350638,
+        "high": 0.9578780232752269
+       },
+       "coverage_fitted": {
+        "count": 1943,
+        "of": 2048,
+        "share": 0.94873046875,
+        "low": 0.9382731551350638,
+        "high": 0.9578780232752269
+       },
+       "too_high": 62,
+       "too_low": 43,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.1686334295786205,
+        "q90": 4.132195627207333,
+        "q90_interval": [
+         4.058316494955973,
+         4.208295791546943
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.13057558272191433,
+        "median": 0.058662286239946404,
+        "of": 2048,
+        "se": 0.017954954889456295
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": -0.00033556679861316695
+     }
+    },
+    "two-stage": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1949,
+        "of": 2048,
+        "share": 0.95166015625,
+        "low": 0.9414599123851898,
+        "high": 0.9605409072098721
+       },
+       "coverage_fitted": {
+        "count": 1949,
+        "of": 2048,
+        "share": 0.95166015625,
+        "low": 0.9414599123851898,
+        "high": 0.9605409072098721
+       },
+       "too_high": 50,
+       "too_low": 49,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.7722555665620536,
+        "q90": 3.128339799343494,
+        "q90_interval": [
+         3.103478385618102,
+         3.1485942431476115
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.08782064769713509,
+        "median": 0.044817782814025264,
+        "of": 2048,
+        "se": 0.015811392848579735
+       },
+       "verdict": "passes"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1967,
+        "of": 2048,
+        "share": 0.96044921875,
+        "low": 0.9510796588485663,
+        "high": 0.9684692146947437
+       },
+       "coverage_fitted": {
+        "count": 1967,
+        "of": 2048,
+        "share": 0.96044921875,
+        "low": 0.9510796588485663,
+        "high": 0.9684692146947437
+       },
+       "too_high": 44,
+       "too_low": 37,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.8327482030644013,
+        "q90": 3.504252122934811,
+        "q90_interval": [
+         3.450459036752913,
+         3.571685974185301
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.08782064769713509,
+        "median": 0.044817782814025264,
+        "of": 2048,
+        "se": 0.015811392848579735
+       },
+       "verdict": "too conservative"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": -0.0010861493121826213
+     }
+    }
+   },
+   "width": {
+    "independent": {
+     "compared": true,
+     "two_stage_minus_broad": {
+      "difference_nm2": -0.5169035060214933,
+      "low": -0.5665266628119401,
+      "high": -0.47897890950204314
+     }
+    },
+    "replayed": {
+     "compared": false
+    }
+   }
+  },
+  {
+   "id": "C2",
+   "role": "borderline: weak short memory",
+   "records_per_batch": 10,
+   "model_formula": "Stationary two-state Markov chain within a batch, batches independent: r_eff = max(r, -min(p/(1-p), (1-p)/p)); P(Y1=1)=p; P(Y_j=1|Y_{j-1}=1)=p+r_eff*(1-p); P(Y_j=1|Y_{j-1}=0)=p*(1-r_eff).",
+   "parameters": {
+    "r": 0.073
+   },
+   "correlation": {
+    "within": 0.015750823045267474,
+    "between": -2.9777777777777777e-05
+   },
+   "reference_correlation": 0.0158,
+   "plans": {
+    "broad": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1923,
+        "of": 2048,
+        "share": 0.93896484375,
+        "low": 0.9277090567809411,
+        "high": 0.9489425831024988
+       },
+       "coverage_fitted": {
+        "count": 1923,
+        "of": 2048,
+        "share": 0.93896484375,
+        "low": 0.9277090567809411,
+        "high": 0.9489425831024988
+       },
+       "too_high": 65,
+       "too_low": 60,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.050776979979971,
+        "q90": 3.679792128113376,
+        "q90_interval": [
+         3.6482217913060513,
+         3.7247244966291415
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.12359625765836321,
+        "median": 0.047844772739709995,
+        "of": 2048,
+        "se": 0.019092955003111686
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1958,
+        "of": 2048,
+        "share": 0.9560546875,
+        "low": 0.9462577738925692,
+        "high": 0.9645172577951407
+       },
+       "coverage_fitted": {
+        "count": 1958,
+        "of": 2048,
+        "share": 0.9560546875,
+        "low": 0.9462577738925692,
+        "high": 0.9645172577951407
+       },
+       "too_high": 47,
+       "too_low": 43,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.324237044019214,
+        "q90": 4.394278957960639,
+        "q90_interval": [
+         4.345776661055846,
+         4.4671540616751315
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.12359625765836321,
+        "median": 0.047844772739709995,
+        "of": 2048,
+        "se": 0.019092955003111686
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.015032695076309647
+     }
+    },
+    "two-stage": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1908,
+        "of": 2048,
+        "share": 0.931640625,
+        "low": 0.9198361085535299,
+        "high": 0.9421903191410491
+       },
+       "coverage_fitted": {
+        "count": 1908,
+        "of": 2048,
+        "share": 0.931640625,
+        "low": 0.9198361085535299,
+        "high": 0.9421903191410491
+       },
+       "too_high": 85,
+       "too_low": 55,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.769548537296286,
+        "q90": 3.1624370581994636,
+        "q90_interval": [
+         3.1301879015007845,
+         3.1842629574127628
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.08689265811506154,
+        "median": 0.0472086518876873,
+        "of": 2048,
+        "se": 0.01685417173472832
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1940,
+        "of": 2048,
+        "share": 0.947265625,
+        "low": 0.9366830328181898,
+        "high": 0.9565432819564784
+       },
+       "coverage_fitted": {
+        "count": 1940,
+        "of": 2048,
+        "share": 0.947265625,
+        "low": 0.9366830328181898,
+        "high": 0.9565432819564784
+       },
+       "too_high": 68,
+       "too_low": 40,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.9849068084695913,
+        "q90": 3.813124197494134,
+        "q90_interval": [
+         3.7712221003995525,
+         3.8721807493000515
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.08689265811506154,
+        "median": 0.0472086518876873,
+        "of": 2048,
+        "se": 0.01685417173472832
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.0155214831259725
+     }
+    }
+   },
+   "width": {
+    "independent": {
+     "compared": false
+    },
+    "replayed": {
+     "compared": true,
+     "two_stage_minus_broad": {
+      "difference_nm2": -0.5811547604665046,
+      "low": -0.6728604600776817,
+      "high": -0.4998507816568676
+     }
+    }
+   }
+  },
+  {
+   "id": "C3",
+   "role": "strong short memory",
+   "records_per_batch": 10,
+   "model_formula": "Stationary two-state Markov chain within a batch, batches independent: r_eff = max(r, -min(p/(1-p), (1-p)/p)); P(Y1=1)=p; P(Y_j=1|Y_{j-1}=1)=p+r_eff*(1-p); P(Y_j=1|Y_{j-1}=0)=p*(1-r_eff).",
+   "parameters": {
+    "r": 0.43
+   },
+   "correlation": {
+    "within": 0.138861316872428,
+    "between": -0.00017325925925925926
+   },
+   "reference_correlation": 0.1389,
+   "plans": {
+    "broad": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1652,
+        "of": 2048,
+        "share": 0.806640625,
+        "low": 0.7888581641950784,
+        "high": 0.8235407103753741
+       },
+       "coverage_fitted": {
+        "count": 1652,
+        "of": 2048,
+        "share": 0.806640625,
+        "low": 0.7888581641950784,
+        "high": 0.8235407103753741
+       },
+       "too_high": 234,
+       "too_low": 162,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.104439616646581,
+        "q90": 4.0542950274729606,
+        "q90_interval": [
+         3.994029771401012,
+         4.125433154400218
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.296039292731306,
+        "median": 0.13319497446427508,
+        "of": 2048,
+        "se": 0.028612286656424523
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1937,
+        "of": 2048,
+        "share": 0.94580078125,
+        "low": 0.9350949684124437,
+        "high": 0.955206456589404
+       },
+       "coverage_fitted": {
+        "count": 1937,
+        "of": 2048,
+        "share": 0.94580078125,
+        "low": 0.9350949684124437,
+        "high": 0.955206456589404
+       },
+       "too_high": 75,
+       "too_low": 36,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 4.923018111184702,
+        "q90": 6.920129921119026,
+        "q90_interval": [
+         6.782754518785009,
+         6.991043140463481
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.296039292731306,
+        "median": 0.13319497446427508,
+        "of": 2048,
+        "se": 0.028612286656424523
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.13669222698225778
+     }
+    },
+    "two-stage": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1711,
+        "of": 2048,
+        "share": 0.83544921875,
+        "low": 0.8186694772137091,
+        "high": 0.8512625379488206
+       },
+       "coverage_fitted": {
+        "count": 1711,
+        "of": 2048,
+        "share": 0.83544921875,
+        "low": 0.8186694772137091,
+        "high": 0.8512625379488206
+       },
+       "too_high": 199,
+       "too_low": 138,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.8163301212745457,
+        "q90": 3.3524423763106803,
+        "q90_interval": [
+         3.3166545991246466,
+         3.377897441578784
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.1981265109824614,
+        "median": 0.13715075197647764,
+        "of": 2048,
+        "se": 0.022961122815254212
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1957,
+        "of": 2048,
+        "share": 0.95556640625,
+        "low": 0.9457235537844695,
+        "high": 0.9640765820865228
+       },
+       "coverage_fitted": {
+        "count": 1957,
+        "of": 2048,
+        "share": 0.95556640625,
+        "low": 0.9457235537844695,
+        "high": 0.9640765820865228
+       },
+       "too_high": 64,
+       "too_low": 27,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 4.412964291274094,
+        "q90": 5.639104622073469,
+        "q90_interval": [
+         5.530370982235429,
+         5.718289212395075
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.1981265109824614,
+        "median": 0.13715075197647764,
+        "of": 2048,
+        "se": 0.022961122815254212
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.13539499777857184
+     }
+    }
+   },
+   "width": {
+    "independent": {
+     "compared": false
+    },
+    "replayed": {
+     "compared": true,
+     "two_stage_minus_broad": {
+      "difference_nm2": -1.2810252990455568,
+      "low": -1.407364684067196,
+      "high": -1.1238454196216274
+     }
+    }
+   }
+  },
+  {
+   "id": "C4",
+   "role": "latent autoregressive gating, short batches",
+   "records_per_batch": 5,
+   "model_formula": "Gaussian latent chain within a batch, batches independent: y_1~N(0,1); y_j=phi*y_{j-1}+sqrt(1-phi^2)*e_j, e_j~N(0,1); Y_j=1 if Phi(y_j)<p.",
+   "parameters": {
+    "phi": 0.62
+   },
+   "correlation": {
+    "within": 0.2846842592592592,
+    "between": 0.00018279461279461278
+   },
+   "reference_correlation": 0.2847,
+   "plans": {
+    "broad": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1770,
+        "of": 2048,
+        "share": 0.8642578125,
+        "low": 0.8486577877587749,
+        "high": 0.878806738093834
+       },
+       "coverage_fitted": {
+        "count": 1770,
+        "of": 2048,
+        "share": 0.8642578125,
+        "low": 0.8486577877587749,
+        "high": 0.878806738093834
+       },
+       "too_high": 164,
+       "too_low": 114,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.072167288352601,
+        "q90": 3.897003641922722,
+        "q90_interval": [
+         3.824858041270467,
+         3.9308486160024128
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.19487216563903792,
+        "median": 0.08604621724445405,
+        "of": 2048,
+        "se": 0.02401647789071348
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1980,
+        "of": 2048,
+        "share": 0.966796875,
+        "low": 0.9580951843878641,
+        "high": 0.974126128895417
+       },
+       "coverage_fitted": {
+        "count": 1980,
+        "of": 2048,
+        "share": 0.966796875,
+        "low": 0.9580951843878641,
+        "high": 0.974126128895417
+       },
+       "too_high": 46,
+       "too_low": 22,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 4.480248755802382,
+        "q90": 5.940311677611878,
+        "q90_interval": [
+         5.820719021709064,
+         6.023881979990706
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.19487216563903792,
+        "median": 0.08604621724445405,
+        "of": 2048,
+        "se": 0.02401647789071348
+       },
+       "verdict": "too conservative"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.24616406457003737
+     }
+    },
+    "two-stage": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1738,
+        "of": 2048,
+        "share": 0.8486328125,
+        "low": 0.8323685996447303,
+        "high": 0.8638919485655618
+       },
+       "coverage_fitted": {
+        "count": 1738,
+        "of": 2048,
+        "share": 0.8486328125,
+        "low": 0.8323685996447303,
+        "high": 0.8638919485655618
+       },
+       "too_high": 194,
+       "too_low": 116,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.8244227742918735,
+        "q90": 3.3358618285673494,
+        "q90_interval": [
+         3.299480922126069,
+         3.3730861922564284
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.21191405758294246,
+        "median": 0.12961258929025732,
+        "of": 2048,
+        "se": 0.022378231475815538
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1958,
+        "of": 2048,
+        "share": 0.9560546875,
+        "low": 0.9462577738925692,
+        "high": 0.9645172577951407
+       },
+       "coverage_fitted": {
+        "count": 1958,
+        "of": 2048,
+        "share": 0.9560546875,
+        "low": 0.9462577738925692,
+        "high": 0.9645172577951407
+       },
+       "too_high": 60,
+       "too_low": 30,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 4.105480175022906,
+        "q90": 5.0198976129369095,
+        "q90_interval": [
+         4.94243802695479,
+         5.080986960507192
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.21191405758294246,
+        "median": 0.12961258929025732,
+        "of": 2048,
+        "se": 0.022378231475815538
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.2503670325295022
+     }
+    }
+   },
+   "width": {
+    "independent": {
+     "compared": false
+    },
+    "replayed": {
+     "compared": false
+    }
+   }
+  },
+  {
+   "id": "C5",
+   "role": "reversal: alternating records, dependence below independence",
+   "records_per_batch": 10,
+   "model_formula": "Stationary two-state Markov chain within a batch, batches independent: r_eff = max(r, -min(p/(1-p), (1-p)/p)); P(Y1=1)=p; P(Y_j=1|Y_{j-1}=1)=p+r_eff*(1-p); P(Y_j=1|Y_{j-1}=0)=p*(1-r_eff).",
+   "parameters": {
+    "r": -0.23
+   },
+   "correlation": {
+    "within": -0.03823333333333333,
+    "between": -0.00021133333333333334
+   },
+   "reference_correlation": 0.0,
+   "plans": {
+    "broad": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1974,
+        "of": 2048,
+        "share": 0.9638671875,
+        "low": 0.9548490787320749,
+        "high": 0.9715235693320547
+       },
+       "coverage_fitted": {
+        "count": 1974,
+        "of": 2048,
+        "share": 0.9638671875,
+        "low": 0.9548490787320749,
+        "high": 0.9715235693320547
+       },
+       "too_high": 42,
+       "too_low": 32,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.0714388090568354,
+        "q90": 3.614406528992374,
+        "q90_interval": [
+         3.576939729999257,
+         3.6482217913060637
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.12087494597944567,
+        "median": 0.10039773521760509,
+        "of": 2048,
+        "se": 0.016264436422225352
+       },
+       "verdict": "too conservative"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1957,
+        "of": 2048,
+        "share": 0.95556640625,
+        "low": 0.9457235537844695,
+        "high": 0.9640765820865228
+       },
+       "coverage_fitted": {
+        "count": 1957,
+        "of": 2048,
+        "share": 0.95556640625,
+        "low": 0.9457235537844695,
+        "high": 0.9640765820865228
+       },
+       "too_high": 50,
+       "too_low": 41,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.9977138202505254,
+        "q90": 3.625671515174691,
+        "q90_interval": [
+         3.5992586338882493,
+         3.6657332569426853
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.12087494597944567,
+        "median": 0.10039773521760509,
+        "of": 2048,
+        "se": 0.016264436422225352
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": -0.0317476357811191
+     }
+    },
+    "two-stage": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1982,
+        "of": 2048,
+        "share": 0.9677734375,
+        "low": 0.9591806538502288,
+        "high": 0.9749901455242515
+       },
+       "coverage_fitted": {
+        "count": 1982,
+        "of": 2048,
+        "share": 0.9677734375,
+        "low": 0.9591806538502288,
+        "high": 0.9749901455242515
+       },
+       "too_high": 38,
+       "too_low": 28,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.757516186598755,
+        "q90": 3.0743392747341707,
+        "q90_interval": [
+         3.05411888823662,
+         3.0981666945797137
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.0693850694571509,
+        "median": 0.04133929222551558,
+        "of": 2048,
+        "se": 0.01449031018086227
+       },
+       "verdict": "too conservative"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1974,
+        "of": 2048,
+        "share": 0.9638671875,
+        "low": 0.9548490787320749,
+        "high": 0.9715235693320547
+       },
+       "coverage_fitted": {
+        "count": 1974,
+        "of": 2048,
+        "share": 0.9638671875,
+        "low": 0.9548490787320749,
+        "high": 0.9715235693320547
+       },
+       "too_high": 41,
+       "too_low": 33,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.7025322830890053,
+        "q90": 3.1329781299071175,
+        "q90_interval": [
+         3.1053270970050857,
+         3.1611684994667932
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.0693850694571509,
+        "median": 0.04133929222551558,
+        "of": 2048,
+        "se": 0.01449031018086227
+       },
+       "verdict": "too conservative"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": -0.031951325769385225
+     }
+    }
+   },
+   "width": {
+    "independent": {
+     "compared": false
+    },
+    "replayed": {
+     "compared": false
+    }
+   }
+  },
+  {
+   "id": "C6",
+   "role": "mixed fast and slow memory",
+   "records_per_batch": 10,
+   "model_formula": "Two time scales within a batch, batches independent: a and b are stationary unit-variance Gaussian AR(1) chains with lag-one coefficients phi_slow and phi_fast; y_j=sqrt(w)*a_j+sqrt(1-w)*b_j; Y_j=1 if Phi(y_j)<p.",
+   "parameters": {
+    "w": 0.37,
+    "phi_slow": 0.96,
+    "phi_fast": 0.31
+   },
+   "correlation": {
+    "within": 0.2463100823045267,
+    "between": -0.0005894074074074074
+   },
+   "reference_correlation": 0.2463,
+   "plans": {
+    "broad": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1641,
+        "of": 2048,
+        "share": 0.80126953125,
+        "low": 0.7833170253777888,
+        "high": 0.8183552805911307
+       },
+       "coverage_fitted": {
+        "count": 1641,
+        "of": 2048,
+        "share": 0.80126953125,
+        "low": 0.7833170253777888,
+        "high": 0.8183552805911307
+       },
+       "too_high": 252,
+       "too_low": 155,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 3.098008907245995,
+        "q90": 4.08381410145539,
+        "q90_interval": [
+         4.010855606805617,
+         4.158814569575274
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.28828568425801876,
+        "median": 0.12208987981781672,
+        "of": 2048,
+        "se": 0.028161147335018465
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1986,
+        "of": 2048,
+        "share": 0.9697265625,
+        "low": 0.9613571992657435,
+        "high": 0.9767124527241213
+       },
+       "coverage_fitted": {
+        "count": 1986,
+        "of": 2048,
+        "share": 0.9697265625,
+        "low": 0.9613571992657435,
+        "high": 0.9767124527241213
+       },
+       "too_high": 41,
+       "too_low": 21,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 5.552255758490887,
+        "q90": 7.96912765874199,
+        "q90_interval": [
+         7.733206192698145,
+         8.157274764680055
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.28828568425801876,
+        "median": 0.12208987981781672,
+        "of": 2048,
+        "se": 0.028161147335018465
+       },
+       "verdict": "too conservative"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.20312755643328406
+     }
+    },
+    "two-stage": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1592,
+        "of": 2048,
+        "share": 0.77734375,
+        "low": 0.7586913761766259,
+        "high": 0.7951987916927972
+       },
+       "coverage_fitted": {
+        "count": 1592,
+        "of": 2048,
+        "share": 0.77734375,
+        "low": 0.7586913761766259,
+        "high": 0.7951987916927972
+       },
+       "too_high": 299,
+       "too_low": 157,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.8665775609537185,
+        "q90": 3.508448459195737,
+        "q90_interval": [
+         3.462935036902568,
+         3.551224266535824
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.30836762560796577,
+        "median": 0.18345970426858482,
+        "of": 2048,
+        "se": 0.02628117616834839
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1963,
+        "of": 2048,
+        "share": 0.95849609375,
+        "low": 0.9489334069110152,
+        "high": 0.9667160331782212
+       },
+       "coverage_fitted": {
+        "count": 1963,
+        "of": 2048,
+        "share": 0.95849609375,
+        "low": 0.9489334069110152,
+        "high": 0.9667160331782212
+       },
+       "too_high": 63,
+       "too_low": 22,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 5.146736129226317,
+        "q90": 6.7117411063251105,
+        "q90_interval": [
+         6.584888921121752,
+         6.814048050200857
+        ]
+       },
+       "bias_nm2": {
+        "mean": 0.30836762560796577,
+        "median": 0.18345970426858482,
+        "of": 2048,
+        "se": 0.02628117616834839
+       },
+       "verdict": "passes"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.21089401724695656
+     }
+    }
+   },
+   "width": {
+    "independent": {
+     "compared": false
+    },
+    "replayed": {
+     "compared": false
+    }
+   }
+  },
+  {
+   "id": "C7",
+   "role": "may vanish: stated batch independence is false",
+   "records_per_batch": 10,
+   "model_formula": "Midpoint wander across batches (batches NOT independent): within each stage, batches are acquired round-robin, one batch per tension in increasing tension, repeated until the stage is complete; batch index k runs over that order and continues into the next stage. u_1~N(0,1); u_k=psi*u_{k-1}+sqrt(1-psi^2)*e_k; records of batch k are independent Bernoulli(truth(offset+s*u_k)(x)). The target stays the nominal area.",
+   "parameters": {
+    "s": 0.83,
+    "psi": 0.87
+   },
+   "correlation": {
+    "within": 0.3250691358024691,
+    "between": 0.03577266666666667
+   },
+   "reference_correlation": 0.3251,
+   "plans": {
+    "broad": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 684,
+        "of": 2048,
+        "share": 0.333984375,
+        "low": 0.31356375547050036,
+        "high": 0.35488129181503003
+       },
+       "coverage_fitted": {
+        "count": 684,
+        "of": 2048,
+        "share": 0.333984375,
+        "low": 0.31356375547050036,
+        "high": 0.35488129181503003
+       },
+       "too_high": 6,
+       "too_low": 1358,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.2581340929920177,
+        "q90": 2.948689323196577,
+        "q90_interval": [
+         2.8992821098372445,
+         2.999854876528273
+        ]
+       },
+       "bias_nm2": {
+        "mean": -1.6840616390480658,
+        "median": -1.7404690884889904,
+        "of": 2048,
+        "se": 0.022684683007779878
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1426,
+        "of": 2048,
+        "share": 0.6962890625,
+        "low": 0.6758579222266681,
+        "high": 0.7161568293392255
+       },
+       "coverage_fitted": {
+        "count": 1426,
+        "of": 2048,
+        "share": 0.6962890625,
+        "low": 0.6758579222266681,
+        "high": 0.7161568293392255
+       },
+       "too_high": 3,
+       "too_low": 619,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 4.226889211955511,
+        "q90": 5.616150306479301,
+        "q90_interval": [
+         5.534465819698994,
+         5.719308343658012
+        ]
+       },
+       "bias_nm2": {
+        "mean": -1.6840616390480658,
+        "median": -1.7404690884889904,
+        "of": 2048,
+        "se": 0.022684683007779878
+       },
+       "verdict": "undercoverage"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.24443980291869097
+     }
+    },
+    "two-stage": {
+     "analyses": {
+      "independent": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 699,
+        "of": 2048,
+        "share": 0.34130859375,
+        "low": 0.32076868221815835,
+        "high": 0.3623037522805445
+       },
+       "coverage_fitted": {
+        "count": 699,
+        "of": 2048,
+        "share": 0.34130859375,
+        "low": 0.32076868221815835,
+        "high": 0.3623037522805445
+       },
+       "too_high": 8,
+       "too_low": 1341,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 2.279398758204585,
+        "q90": 2.891872341070459,
+        "q90_interval": [
+         2.853974131283036,
+         2.954310501980956
+        ]
+       },
+       "bias_nm2": {
+        "mean": -1.6036791864014657,
+        "median": -1.6687436627781107,
+        "of": 2048,
+        "se": 0.023326908905646808
+       },
+       "verdict": "undercoverage"
+      },
+      "replayed": {
+       "runs": 2048,
+       "failure": {
+        "count": 0,
+        "of": 2048,
+        "share": 0.0,
+        "low": 0.0,
+        "high": 0.0017995894645376769
+       },
+       "reasons": {},
+       "coverage": {
+        "count": 1442,
+        "of": 2048,
+        "share": 0.7041015625,
+        "low": 0.6838068349242521,
+        "high": 0.7238104247046666
+       },
+       "coverage_fitted": {
+        "count": 1442,
+        "of": 2048,
+        "share": 0.7041015625,
+        "low": 0.6838068349242521,
+        "high": 0.7238104247046666
+       },
+       "too_high": 2,
+       "too_low": 604,
+       "excludes_zero": {
+        "count": 2048,
+        "of": 2048,
+        "share": 1.0,
+        "low": 0.9982004105354623,
+        "high": 1.0
+       },
+       "width_nm2": {
+        "q50": 4.235922475289231,
+        "q90": 5.598299897694641,
+        "q90_interval": [
+         5.503035875571219,
+         5.723226690870046
+        ]
+       },
+       "bias_nm2": {
+        "mean": -1.6036791864014657,
+        "median": -1.6687436627781107,
+        "of": 2048,
+        "se": 0.023326908905646808
+       },
+       "verdict": "undercoverage"
+      }
+     },
+     "found_correlation": {
+      "of": 2048,
+      "mean": 0.24613533200342197
+     }
+    }
+   },
+   "width": {
+    "independent": {
+     "compared": false
+    },
+    "replayed": {
+     "compared": false
+    }
+   }
+  }
+ ]
+}

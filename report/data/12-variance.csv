@@ -1,0 +1,15 @@
+condition,plan,variance_factor,coverage_percent,textbook_percent,batches_linked
+C1,broad,1.0043,94.531,94.951,0
+C1,two-stage,1.0043,95.166,94.951,0
+C2,broad,1.1418,93.896,93.338,0
+C2,two-stage,1.1418,93.164,93.338,0
+C3,broad,2.2498,80.664,80.869,0
+C3,two-stage,2.2498,83.545,80.869,0
+C4,broad,2.1387,86.426,81.982,0
+C4,two-stage,2.1387,84.863,81.982,0
+C5,broad,0.6559,96.387,98.448,0
+C5,two-stage,0.6559,96.777,98.448,0
+C6,broad,3.2168,80.127,72.551,0
+C6,two-stage,3.2168,77.734,72.551,0
+C7,broad,3.9256,33.398,67.745,1
+C7,two-stage,3.9256,34.131,67.745,1

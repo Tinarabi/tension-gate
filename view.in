@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where should we sample?</title>
+<style>
+body{max-width:980px;color:#21324c;font:17px/1.5 system-ui;margin:1.6em auto;padding:0 12px}
+h1{font:2.2em Georgia;margin:.4em 0}
+a{color:#12685f}button,select{font:inherit;padding:.45em;color:inherit;background:white;border:1px solid #12685f}
+#stats{padding:10px;background:#edf5f4}
+figure{margin:0;overflow:auto}img{width:100%;min-width:670px}summary{cursor:pointer}
+</style>
+<h1>Where should we sample?</h1>
+<p>Choose nine tensions with 60 observations each. The two-state midpoint stays at 10 mN/m. Try a narrow scan and compare the fit with the range of plausible areas.</p>
+<label>Scan (mN/m)
+<select id="design">
+<option value="span">Span · 7.5 – 12.5</option>
+<option value="below">Below · 6 – 8.3</option>
+<option value="above">Above · 11.7 – 14</option>
+<option value="narrow">Narrow · 9.92 – 10.08</option>
+<option value="substate">Three states · 7.5 – 12.5</option>
+</select></label>
+<button id="reset">Reset</button>
+<p id="stats" aria-live="polite"></p>
+<figure tabindex="0"><img id="image" src="span.png" alt="Simulated conducting fraction and joint likelihood for the spanning design"></figure>
+<p>Orange points show simulated counts divided by 60. Peach marks the sampled range. Scroll across to inspect the 68% and 95% joint likelihood contours. The green envelope spans the outer contour’s interior.</p>
+<p id="note"></p>
+<a id="download" href="span.png" download>Save selected figure</a> · <a href="summary.csv" download>All recovery trials summarized</a>
+<script>
+const results=RESULTS
+const q=s=>document.querySelector(s)
+function draw(){
+ const name=q('#design').value, {fit:f,mc:m}=results[name]
+ q('#image').src=q('#download').href=name+'.png'
+ q('#image').alt='Simulated '+name+' design, fitted curve and likelihood'
+ q('#stats').textContent='Seed 0 · area '+f.area.toFixed(2)+' nm² · 95% profile ['+f.low.toFixed(2)+', '+f.high.toFixed(2)+'] nm² · slope/intercept correlation '+f.slope_intercept_corr.toFixed(5)+(f.near_saturation?' · near saturation':'')
+ q('#note').textContent='Over 300 simulations, '+(300-m.success)+' fits failed. '+(100*m.coverage).toFixed(1)+'% of runs yielded an interval containing '+(name==='substate'?'the fully open branch area. Both conducting states count as open, so the two-state target has changed.':'the generating area. Mean width among successes was '+m.width_nm2.toFixed(2)+' nm².')
+}
+q('#design').onchange=draw
+q('#reset').onclick=()=>{q('#design').value='span';draw()}
+draw()
+</script></html>

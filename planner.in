@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Where should 540 observations go?</title>
+<style>
+:root{--bg:#fff;--ink:#17283f;--soft:#56626f;--line:#d5dce3;--a:#12685f;--b:#a63c0e;--band:#f6e6d6;--fail:#d9a48c}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#e6ebf1;--soft:#a7b2be;--line:#33404e;--a:#6cc9bb;--b:#f09a76;--band:#3a2c1f;--fail:#7d4630}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1080px;padding:20px 16px 40px}
+h1{line-height:1.2;margin:.3em 0}h2{font-size:1.25rem;margin:1.8em 0 .3em}p{max-width:72ch}.soft{color:var(--soft);font-size:.92rem}
+td .soft{font-size:inherit}form{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end}label{font-size:.95rem}form label.s{flex:1 1 230px}
+select,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}select{display:block}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}figure{margin:0}figcaption{font-weight:600;font-size:.95rem}
+svg{display:block;width:100%;height:auto}svg text{fill:var(--soft);font-size:12.5px}
+input[type=range]{width:100%;accent-color:var(--a);display:block}output{font-variant-numeric:tabular-nums;font-weight:600}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;margin-top:.6em}td,th{padding:.25em .8em;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left;padding-left:0}
+.a{color:var(--a);font-weight:600}.b{color:var(--b);font-weight:600}a{color:var(--a)}tr.on td{font-weight:600}
+@media(max-width:800px){.grid{grid-template-columns:minmax(0,1fr)}td,th{padding:.25em .3em;font-size:.88rem}}
+@media(max-width:360px){td,th{font-size:.8rem;padding:.25em .2em}}
+</style></head><body>
+<h1>Where should 540 observations go?</h1>
+<p>A simulated channel opens under tension. Its true midpoint is 10 mN/m, but you may not know that. Move the scan. Watch how precise the fitted area is, and how often there is no estimate at all.</p>
+<p role="note" style="border-left:6px solid var(--b);background:var(--band);padding:.5em 1em"><strong>Every interval on this page assumes that all 540 records are independent.</strong> If records come in correlated batches, these intervals can contain the true area far less often than 95%. <a href="../batches/index.html">What happens with batches</a></p>
+<form id="form">
+<label class="s" for="c">Centre of the scan <output id="co"></output><input type="range" id="c" min="0" step="1"></label>
+<label class="s" for="h">Half range <output id="ho"></output><input type="range" id="h" min="0" step="1"></label>
+<button type="reset" id="reset">Reset</button><button type="button" id="save">Save values</button>
+</form>
+<p class="soft">Always nine tensions with 60 observations each. Results are precomputed for the settings on the sliders.</p>
+<div class="grid">
+<figure><figcaption>Example run</figcaption><div id="curve"></div><p class="soft"><span class="b">Dashed: true curve.</span> <span class="a">Solid: fitted curve.</span> Dots: observed fractions. Shaded: the scan.</p></figure>
+<figure><figcaption>All <span id="count"></span> runs, sorted by interval width (nm²)</figcaption><div id="runs"></div><p class="soft"><span class="a">Bars: width of the 95% interval.</span> <span class="b">Block: runs with no estimate.</span></p></figure></div>
+<figure><figcaption>Area in the example run (nm²)</figcaption><div id="area"></div></figure>
+<table><tbody id="rows" aria-live="polite"></tbody></table>
+
+<h2>You do not know the midpoint</h2>
+<p>Here the midpoint of each run lies anywhere from 8 to 12 mN/m, and no plan is told where. The two-stage plan spends <span id="first"></span> observations on a pilot and places the other <span id="second"></span> from the pilot counts.</p>
+<label>Plan <select id="plan"></select></label>
+<div class="grid"><figure><figcaption>Share of all runs that reach a given width (%)</figcaption><div id="reach"></div><p class="soft"><span class="a">Solid: chosen plan.</span> <span class="b">Dashed: broad scan.</span> A curve that stops below 100% has failed runs.</p></figure>
+<figure><figcaption>Runs with no estimate (%)</figcaption><div id="where"></div><p class="soft">Dots: simulated share. Lines: 95% interval for the simulation noise.</p></figure></div>
+<table><thead><tr><th>Plan</th><th>No estimate</th><th>Contains true area, all runs</th><th>Fitted runs only</th><th>Width reached by 9 in 10</th></tr></thead><tbody id="plans"></tbody></table>
+<p class="soft">A run with no estimate counts as a miss under “all runs” and as infinitely wide in the last column. Both tuned plans were chosen for this area and this range of midpoints.</p>
+
+<h2>When the model is wrong</h2>
+<p>Real channels can have a partly open state. A two-state fit then returns an effective area, and that number depends on the plan.</p>
+<label>What counts as open <select id="rule"><option value="any">any current, partial or full</option><option value="full">full current only</option><option value="two">no partial state, model is right</option></select></label>
+<table><thead><tr><th>Plan</th><th>What the fit aims at (nm²)</th><th>Contains the full 8.28 nm²</th><th>Misfit noticed</th></tr></thead><tbody id="wrong"></tbody></table>
+<p class="soft">All data are simulated. The area is the slope of a curve. No molecular size was measured. The first column is a mean over runs. “Misfit noticed” is the share of fitted runs that a deviance test at 5% rejects.</p>
+<script>
+const G=/*GRID*/null,R=/*RESULTS*/null,$=i=>document.getElementById(i),LOGIT=R.logit,NAMES={span:'Stored, 7.5–12.5',below:'Stored, 6–8.3',above:'Stored, 11.7–14',narrow:'Stored, 9.92–10.08',broad:`Broad, ${10-R.setting.broad_half}–${10+R.setting.broad_half}`,'two-stage':'Two-stage',oracle:'Knows the midpoint','wrong pilot':'Another run’s pilot'};
+const n=(v,d=2)=>v.toFixed(d).replace('-','−'),pc=(r,d=1)=>r.share==null?'undefined':n(100*r.share,d)+'%',range=r=>r.share==null?'':` (${n(100*r.low,1)}–${n(100*r.high,1)})`;
+const wide=v=>v==null?'not reached':n(v)+' nm²',prob=(x,a,g)=>1/(1+Math.exp(g-x*a/LOGIT));
+function plot(id,{x,y,xt,yt,xl,label,h=250,L=44,body}){const w=Math.max(270,$(id).clientWidth||330),r=12,t=10,b=h-38,sc=(q,lo,hi)=>v=>lo+(q.log?Math.log(v/q[0])/Math.log(q[1]/q[0]):(v-q[0])/(q[1]-q[0]))*(hi-lo),X=sc(x,L,w-r),Y=sc(y,b,t);
+ let s=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="${label}">`+body(X,Y,b,t,true);
+ for(const v of yt)s+=`<path d="M${L} ${Y(v)}H${w-r}" stroke="var(--line)"/><text x="${L-6}" y="${Y(v)+4}" text-anchor="end">${String(v).replace('-','−')}</text>`;
+ for(const v of xt)s+=`<text x="${X(v)}" y="${b+16}" text-anchor="middle">${String(v).replace('-','−')}</text>`;
+ $(id).innerHTML=s+`<text x="${w-r}" y="${h-4}" text-anchor="end">${xl}</text>`+body(X,Y,b,t,false)+'</svg>'}
+const line=(pts,c,dash)=>`<path fill="none" stroke="var(--${c})" stroke-width="2.2" ${dash?'stroke-dasharray="6 4"':''} d="M${pts.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L')}"/>`;
+const log=a=>Object.assign(a,{log:1}),W=log([.8,400]),WT=[1,3,10,30,100,300];
+let cell;
+function scan(){const c=G.centres[+$('c').value],h=G.halves[+$('h').value];cell=G.cells.find(q=>q.centre===c&&q.half===h);const e=cell.example,f=e.fit,s=cell.summary,ok=f.area!=null,xs=Array.from({length:9},(_,i)=>c-h+i*h/4),T=Array.from({length:201},(_,i)=>i/10);
+ $('co').textContent=n(c,1)+' mN/m';$('ho').textContent='±'+n(h,2)+' mN/m';$('count').textContent=G.runs;
+ $('c').setAttribute('aria-valuetext',$('co').textContent);$('h').setAttribute('aria-valuetext',$('ho').textContent);
+ plot('curve',{x:[0,20],y:[-.03,1.03],xt:[0,5,10,15,20],yt:[0,.5,1],xl:'tension (mN/m)',label:'Open probability against tension',body:(X,Y,b,t,u)=>u?`<rect x="${X(c-h)}" width="${Math.max(2,X(c+h)-X(c-h))}" y="${t}" height="${b-t}" fill="var(--band)"/>`:line(T.map(v=>[X(v),Y(prob(v,G.area_nm2,G.energy_kBT))]),'b',1)+(ok?line(T.map(v=>[X(v),Y(prob(v,f.area,f.energy))]),'a'):'')+xs.map((v,i)=>`<circle cx="${X(v)}" cy="${Y(e.open[i]/60)}" r="4" fill="var(--ink)" stroke="var(--bg)"/>`).join('')});
+ const w=cell.widths,N=G.runs,F=N-w.length;
+ plot('runs',{x:[0,N],y:W,xt:[0,100,200,300].filter(v=>v<=N),yt:WT,xl:'runs',label:`${F} of ${N} runs have no estimate. The other widths are sorted.`,body:(X,Y,b,t,u)=>{if(!u)return F>N/6?`<text x="${(X(w.length)+X(N))/2}" y="${t+18}" text-anchor="middle" style="fill:var(--ink)">${F} failed</text>`:'';
+  return(F?`<rect x="${X(w.length)}" width="${X(N)-X(w.length)}" y="${t}" height="${b-t}" fill="var(--fail)"/>`:'')+(w.length?`<path fill="var(--a)" d="M${X(0)} ${b}`+w.map((v,i)=>`L${X(i).toFixed(1)} ${Y(v).toFixed(1)}L${X(i+1).toFixed(1)} ${Y(v).toFixed(1)}`).join('')+`L${X(w.length)} ${b}Z"/>`:'')}});
+ const M=ok?Math.max(20,Math.ceil(f.high/10)*10):20,st=M>100?50:M>40?20:5;
+ plot('area',{x:[0,M],y:[0,3],xt:Array.from({length:Math.floor(M/st)+1},(_,i)=>i*st),yt:[],xl:'effective area (nm²)',label:'Fitted area with its interval, and the true area',h:104,L:14,body:(X,Y,b,t,u)=>u?`<path d="M${X(0)} ${b}H${X(M)}" stroke="var(--soft)"/>`:`<path d="M${X(G.area_nm2)} ${t+16}V${b}" stroke="var(--b)" stroke-width="2.5" stroke-dasharray="6 4"/><text x="${X(G.area_nm2)}" y="${t+9}" text-anchor="middle" style="fill:var(--b)">true ${n(G.area_nm2)}</text>`+(ok?`<path d="M${X(f.low)} ${Y(1)}H${X(f.high)}" stroke="var(--a)" stroke-width="4"/><circle cx="${X(f.area)}" cy="${Y(1)}" r="6" fill="var(--a)" stroke="var(--bg)"/>`:`<text x="${X(M*.98)}" y="${Y(1)}" text-anchor="end">no estimate in this run</text>`)});
+ const g=s.reasons,why=Object.entries(g).filter(q=>q[1]).map(q=>`${q[1]} ${({'saturated':'all open or all closed','separation':'open and closed never overlap','flat or reversed':'flat or falling'})[q[0]]}`).join(', ');
+ $('rows').innerHTML=[['Example, fitted area',ok?`${n(f.area)} nm², interval ${n(f.low)} to ${n(f.high)}`:'none, '+f.outcome],['Runs with no estimate',`${s.failure.count} of ${N}`+(why?'<br><span class="soft">'+why+'</span>':'')],['Interval reaches down to zero',`${s.one_sided.count} of ${N}`],['Contains the true area, all runs',pc(s.coverage_all)+range(s.coverage_all)],['Contains the true area, fitted runs only',pc(s.coverage_fitted)+range(s.coverage_fitted)],['Median width, all runs',wide(s.width_all_nm2.q50)],['Width reached by 9 in 10 runs',wide(s.width_all_nm2.q90)]].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('')}
+function plans(){const p=$('plan').value,d=R.designs;
+ const c=(m,X,Y)=>R.reach[m].map(q=>[X(q[0]),Y(q[1])]);
+ plot('reach',{x:W,y:[0,100],xt:WT,yt:[0,25,50,75,100],xl:'width (nm²)',label:'Cumulative share of all runs against interval width',body:(X,Y,b,t,u)=>u?'':(p==='broad'?'':line(c('broad',X,Y),'b',1))+line(c(p,X,Y),'a')});
+ plot('where',{x:[-2,2],y:[0,105],xt:[-2,-1,0,1,2],yt:[0,25,50,75,100],xl:'true midpoint minus 10 (mN/m)',label:'Share of runs without an estimate against the hidden midpoint',body:(X,Y,b,t,u)=>u?'':R.by_offset[p].map(q=>{const x=X((q.offset[0]+q.offset[1])/2),f=q.failure;return`<path d="M${x} ${Y(100*f.low)}V${Y(100*f.high)}" stroke="var(--a)" stroke-width="2"/><circle cx="${x}" cy="${Y(100*f.share)}" r="4.5" fill="var(--a)"/>`}).join('')});
+ $('plans').innerHTML=Object.keys(NAMES).map(m=>`<tr class="${m===p?'on':''}"><td>${NAMES[m]}</td><td>${pc(d[m].failure)}</td><td>${pc(d[m].coverage_all)}</td><td>${pc(d[m].coverage_fitted)}</td><td>${wide(d[m].width_all_nm2.q90)}</td></tr>`).join('')}
+function wrong(){const k=$('rule').value;$('wrong').innerHTML=Object.entries(R.misfit[k]).map(([m,s])=>`<tr><td>${NAMES[m]}</td><td>${n(s.target_nm2?s.target_nm2.mean:R.area_nm2)}</td><td>${pc(s.coverage_all)}</td><td>${pc(s.flagged_fitted)}</td></tr>`).join('')}
+const all=()=>{scan();plans();wrong()};
+function start(){$('c').max=G.centres.length-1;$('h').max=G.halves.length-1;$('c').value=G.centres.indexOf(10);$('h').value=G.halves.indexOf(2.5);$('plan').value='two-stage';$('rule').value='any';all()}
+$('first').textContent=R.setting.pilot;$('second').textContent=540-R.setting.pilot;$('plan').innerHTML=Object.entries(NAMES).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+$('c').oninput=$('h').oninput=scan;$('plan').onchange=plans;$('rule').onchange=wrong;$('form').addEventListener('reset',e=>{e.preventDefault();start()});
+$('save').onclick=()=>{const p=$('plan').value,k=$('rule').value,v={source:'simulated',scan:{centre_mN_m:cell.centre,half_range_mN_m:cell.half,runs:G.runs,example:cell.example,summary:cell.summary},plan:{name:p,summary:R.designs[p]},wrong_model:{rule:k,summary:R.misfit[k]}},u=URL.createObjectURL(new Blob([JSON.stringify(v,null,1)+'\n'],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='plan.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1e3)};
+let w0=0;new ResizeObserver(()=>{if(innerWidth!==w0){w0=innerWidth;all()}}).observe(document.body);start();
+</script></body></html>

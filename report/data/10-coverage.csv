@@ -1,0 +1,29 @@
+condition,name,plan,analysis,covered,runs,share_percent,low_percent,high_percent,verdict
+C1,No memory,broad,independent,1936,2048,94.531,93.457,95.476,passes
+C1,No memory,broad,replayed,1943,2048,94.873,93.827,95.788,passes
+C1,No memory,two-stage,independent,1949,2048,95.166,94.146,96.054,passes
+C1,No memory,two-stage,replayed,1967,2048,96.045,95.108,96.847,too conservative
+C2,Weak Markov,broad,independent,1923,2048,93.896,92.771,94.894,undercoverage
+C2,Weak Markov,broad,replayed,1958,2048,95.605,94.626,96.452,passes
+C2,Weak Markov,two-stage,independent,1908,2048,93.164,91.984,94.219,undercoverage
+C2,Weak Markov,two-stage,replayed,1940,2048,94.727,93.668,95.654,passes
+C3,Strong Markov,broad,independent,1652,2048,80.664,78.886,82.354,undercoverage
+C3,Strong Markov,broad,replayed,1937,2048,94.58,93.509,95.521,passes
+C3,Strong Markov,two-stage,independent,1711,2048,83.545,81.867,85.126,undercoverage
+C3,Strong Markov,two-stage,replayed,1957,2048,95.557,94.572,96.408,passes
+C4,"Latent, batches of 5",broad,independent,1770,2048,86.426,84.866,87.881,undercoverage
+C4,"Latent, batches of 5",broad,replayed,1980,2048,96.68,95.81,97.413,too conservative
+C4,"Latent, batches of 5",two-stage,independent,1738,2048,84.863,83.237,86.389,undercoverage
+C4,"Latent, batches of 5",two-stage,replayed,1958,2048,95.605,94.626,96.452,passes
+C5,Alternating,broad,independent,1974,2048,96.387,95.485,97.152,too conservative
+C5,Alternating,broad,replayed,1957,2048,95.557,94.572,96.408,passes
+C5,Alternating,two-stage,independent,1982,2048,96.777,95.918,97.499,too conservative
+C5,Alternating,two-stage,replayed,1974,2048,96.387,95.485,97.152,too conservative
+C6,Fast and slow,broad,independent,1641,2048,80.127,78.332,81.836,undercoverage
+C6,Fast and slow,broad,replayed,1986,2048,96.973,96.136,97.671,too conservative
+C6,Fast and slow,two-stage,independent,1592,2048,77.734,75.869,79.52,undercoverage
+C6,Fast and slow,two-stage,replayed,1963,2048,95.85,94.893,96.672,passes
+C7,Wandering midpoint,broad,independent,684,2048,33.398,31.356,35.488,undercoverage
+C7,Wandering midpoint,broad,replayed,1426,2048,69.629,67.586,71.616,undercoverage
+C7,Wandering midpoint,two-stage,independent,699,2048,34.131,32.077,36.23,undercoverage
+C7,Wandering midpoint,two-stage,replayed,1442,2048,70.41,68.381,72.381,undercoverage

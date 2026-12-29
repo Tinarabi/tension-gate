@@ -1,0 +1,13 @@
+condition,plan,share_percent,low_percent,high_percent,verdict
+C1,broad,94.873,93.827,95.788,passes
+C1,two-stage,96.045,95.108,96.847,too conservative
+C2,broad,95.605,94.626,96.452,passes
+C2,two-stage,94.727,93.668,95.654,passes
+C3,broad,94.58,93.509,95.521,passes
+C3,two-stage,95.557,94.572,96.408,passes
+C4,broad,96.68,95.81,97.413,too conservative
+C4,two-stage,95.605,94.626,96.452,passes
+C5,broad,95.557,94.572,96.408,passes
+C5,two-stage,96.387,95.485,97.152,too conservative
+C6,broad,96.973,96.136,97.671,too conservative
+C6,two-stage,95.85,94.893,96.672,passes

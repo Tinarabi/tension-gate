@@ -1,0 +1,1971 @@
+{
+ "numbers": {
+  "exact area": {
+   "text": "8.284",
+   "what": "generator area in square nanometres",
+   "file": "dependence/settings.json"
+  },
+  "runs": {
+   "text": "2,048",
+   "what": "runs per condition and plan",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C1 independent broad": {
+   "text": "94.5% (1936 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C1 independent broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "correlation C1": {
+   "text": "0.001, between batches 0.000",
+   "what": "correlation at half open",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C1 replayed broad": {
+   "text": "94.9% (1943 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C1 replayed broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C1 independent two-stage": {
+   "text": "95.2% (1949 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C1 independent two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C1 replayed two-stage": {
+   "text": "96.0% (1967 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C1 replayed two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C2 independent broad": {
+   "text": "93.9% (1923 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C2 independent broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "correlation C2": {
+   "text": "0.016, between batches -0.000",
+   "what": "correlation at half open",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C2 replayed broad": {
+   "text": "95.6% (1958 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C2 replayed broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C2 independent two-stage": {
+   "text": "93.2% (1908 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C2 independent two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C2 replayed two-stage": {
+   "text": "94.7% (1940 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C2 replayed two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C3 independent broad": {
+   "text": "80.7% (1652 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C3 independent broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "correlation C3": {
+   "text": "0.139, between batches -0.000",
+   "what": "correlation at half open",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C3 replayed broad": {
+   "text": "94.6% (1937 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C3 replayed broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C3 independent two-stage": {
+   "text": "83.5% (1711 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C3 independent two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C3 replayed two-stage": {
+   "text": "95.6% (1957 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C3 replayed two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C4 independent broad": {
+   "text": "86.4% (1770 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C4 independent broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "correlation C4": {
+   "text": "0.285, between batches 0.000",
+   "what": "correlation at half open",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C4 replayed broad": {
+   "text": "96.7% (1980 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C4 replayed broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C4 independent two-stage": {
+   "text": "84.9% (1738 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C4 independent two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C4 replayed two-stage": {
+   "text": "95.6% (1958 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C4 replayed two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C5 independent broad": {
+   "text": "96.4% (1974 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C5 independent broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "correlation C5": {
+   "text": "-0.038, between batches -0.000",
+   "what": "correlation at half open",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C5 replayed broad": {
+   "text": "95.6% (1957 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C5 replayed broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C5 independent two-stage": {
+   "text": "96.8% (1982 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C5 independent two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C5 replayed two-stage": {
+   "text": "96.4% (1974 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C5 replayed two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C6 independent broad": {
+   "text": "80.1% (1641 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C6 independent broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "correlation C6": {
+   "text": "0.246, between batches -0.001",
+   "what": "correlation at half open",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C6 replayed broad": {
+   "text": "97.0% (1986 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C6 replayed broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C6 independent two-stage": {
+   "text": "77.7% (1592 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C6 independent two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C6 replayed two-stage": {
+   "text": "95.8% (1963 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C6 replayed two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C7 independent broad": {
+   "text": "33.4% (684 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C7 independent broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "correlation C7": {
+   "text": "0.325, between batches 0.036",
+   "what": "correlation at half open",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C7 replayed broad": {
+   "text": "69.6% (1426 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C7 replayed broad": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C7 independent two-stage": {
+   "text": "34.1% (699 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C7 independent two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "cover C7 replayed two-stage": {
+   "text": "70.4% (1442 of 2048)",
+   "what": "runs whose interval holds the true area",
+   "file": "dependence/decisions.csv"
+  },
+  "missing interval C7 replayed two-stage": {
+   "text": "0",
+   "what": "runs without an interval",
+   "file": "dependence/decisions.csv"
+  },
+  "aware range": {
+   "text": "94.6 to 97.0%",
+   "what": "batch-aware coverage, independent batches",
+   "file": "dependence/decisions.csv"
+  },
+  "alone worst": {
+   "text": "77.7%",
+   "what": "lowest independent-record coverage, independent batches",
+   "file": "dependence/decisions.csv"
+  },
+  "cells": {
+   "text": "8 pass, 4 too wide, 12 cells",
+   "what": "batch-aware cells with independent batches, six conditions and two plans",
+   "file": "dependence/decisions.csv"
+  },
+  "in 100 C7 independent broad": {
+   "text": "33 of 100",
+   "what": "C7 coverage as a count in 100",
+   "file": "dependence/decisions.csv"
+  },
+  "in 100 C7 replayed broad": {
+   "text": "70 of 100",
+   "what": "C7 coverage as a count in 100",
+   "file": "dependence/decisions.csv"
+  },
+  "in 100 C7 independent two-stage": {
+   "text": "34 of 100",
+   "what": "C7 coverage as a count in 100",
+   "file": "dependence/decisions.csv"
+  },
+  "in 100 C7 replayed two-stage": {
+   "text": "70 of 100",
+   "what": "C7 coverage as a count in 100",
+   "file": "dependence/decisions.csv"
+  },
+  "factor C3": {
+   "text": "2.25, 4.4",
+   "what": "variance factor and worth of ten records at correlation 0.139",
+   "file": "dependence/decisions.csv"
+  },
+  "width C1 broad independent": {
+   "text": "median 3.05, nine in ten 3.65",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C1 broad replayed": {
+   "text": "median 3.17, nine in ten 4.13",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C1 broad": {
+   "text": "43.9%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C1 two-stage independent": {
+   "text": "median 2.77, nine in ten 3.13",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C1 two-stage replayed": {
+   "text": "median 2.83, nine in ten 3.50",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C1 two-stage": {
+   "text": "44.1%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C2 broad independent": {
+   "text": "median 3.05, nine in ten 3.68",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C2 broad replayed": {
+   "text": "median 3.32, nine in ten 4.39",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C2 broad": {
+   "text": "32.8%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C2 two-stage independent": {
+   "text": "median 2.77, nine in ten 3.16",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C2 two-stage replayed": {
+   "text": "median 2.98, nine in ten 3.81",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C2 two-stage": {
+   "text": "32.1%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C3 broad independent": {
+   "text": "median 3.10, nine in ten 4.05",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C3 broad replayed": {
+   "text": "median 4.92, nine in ten 6.92",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C3 broad": {
+   "text": "1.7%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C3 two-stage independent": {
+   "text": "median 2.82, nine in ten 3.35",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C3 two-stage replayed": {
+   "text": "median 4.41, nine in ten 5.64",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C3 two-stage": {
+   "text": "0.9%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C4 broad independent": {
+   "text": "median 3.07, nine in ten 3.90",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C4 broad replayed": {
+   "text": "median 4.48, nine in ten 5.94",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C4 broad": {
+   "text": "0.0%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C4 two-stage independent": {
+   "text": "median 2.82, nine in ten 3.34",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C4 two-stage replayed": {
+   "text": "median 4.11, nine in ten 5.02",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C4 two-stage": {
+   "text": "0.0%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C5 broad independent": {
+   "text": "median 3.07, nine in ten 3.61",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C5 broad replayed": {
+   "text": "median 3.00, nine in ten 3.63",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C5 broad": {
+   "text": "63.4%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C5 two-stage independent": {
+   "text": "median 2.76, nine in ten 3.07",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C5 two-stage replayed": {
+   "text": "median 2.70, nine in ten 3.13",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C5 two-stage": {
+   "text": "63.0%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C6 broad independent": {
+   "text": "median 3.10, nine in ten 4.08",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C6 broad replayed": {
+   "text": "median 5.55, nine in ten 7.97",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C6 broad": {
+   "text": "0.1%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C6 two-stage independent": {
+   "text": "median 2.87, nine in ten 3.51",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C6 two-stage replayed": {
+   "text": "median 5.15, nine in ten 6.71",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C6 two-stage": {
+   "text": "0.0%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C7 broad independent": {
+   "text": "median 2.26, nine in ten 2.95",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C7 broad replayed": {
+   "text": "median 4.23, nine in ten 5.62",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C7 broad": {
+   "text": "0.2%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "width C7 two-stage independent": {
+   "text": "median 2.28, nine in ten 2.89",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "width C7 two-stage replayed": {
+   "text": "median 4.24, nine in ten 5.60",
+   "what": "interval width, nm²",
+   "file": "dependence/results.json"
+  },
+  "narrower C7 two-stage": {
+   "text": "0.4%",
+   "what": "runs where the batch-aware interval is the narrower one",
+   "file": "dependence/runs.csv.gz"
+  },
+  "area": {
+   "text": "8.28",
+   "what": "true area, nm²",
+   "file": "dependence/results.json"
+  },
+  "pilot gain C1 independent": {
+   "text": "0.52 (0.48 to 0.57)",
+   "what": "two-stage narrower than broad, nine-in-ten width, nm²",
+   "file": "dependence/results.json"
+  },
+  "pilot gain C2 replayed": {
+   "text": "0.58 (0.50 to 0.67)",
+   "what": "two-stage narrower than broad, nine-in-ten width, nm²",
+   "file": "dependence/results.json"
+  },
+  "pilot gain C3 replayed": {
+   "text": "1.28 (1.12 to 1.41)",
+   "what": "two-stage narrower than broad, nine-in-ten width, nm²",
+   "file": "dependence/results.json"
+  },
+  "bias C1 broad": {
+   "text": "+0.13, +0.1, size 0.1",
+   "what": "mean fitted area less the truth, nm²",
+   "file": "dependence/runs.csv.gz"
+  },
+  "bias C1 two-stage": {
+   "text": "+0.09, +0.1, size 0.1",
+   "what": "mean fitted area less the truth, nm²",
+   "file": "dependence/runs.csv.gz"
+  },
+  "bias C7 broad": {
+   "text": "-1.68, -1.7, size 1.7",
+   "what": "mean fitted area less the truth, nm²",
+   "file": "dependence/runs.csv.gz"
+  },
+  "bias C7 two-stage": {
+   "text": "-1.60, -1.6, size 1.6",
+   "what": "mean fitted area less the truth, nm²",
+   "file": "dependence/runs.csv.gz"
+  },
+  "wander": {
+   "text": "0.83, 0.87",
+   "what": "standard deviation of the midpoint (mN/m) and link between batches",
+   "file": "dependence/settings.json"
+  },
+  "flattened": {
+   "text": "6.0",
+   "what": "area of the curve fitted to the flattened probability, nm²",
+   "file": "attenuation.py"
+  },
+  "holds shifted independent": {
+   "text": "74.6% hold 6.6",
+   "what": "C7 broad intervals that hold the true area less the mean shift",
+   "file": "dependence/runs.csv.gz"
+  },
+  "holds shifted replayed": {
+   "text": "96.3% hold 6.6",
+   "what": "C7 broad intervals that hold the true area less the mean shift",
+   "file": "dependence/runs.csv.gz"
+  },
+  "second C3 independent broad": {
+   "text": "80.4% of 2000, 0.2 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second C3 replayed broad": {
+   "text": "94.3% of 2000, 0.4 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second C3 independent two-stage": {
+   "text": "79.6% of 2000, 3.2 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second C3 replayed two-stage": {
+   "text": "94.9% of 2000, 1.1 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second C7 independent broad": {
+   "text": "34.2% of 2000, 0.5 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second C7 replayed broad": {
+   "text": "69.7% of 2000, 0.0 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second C7 independent two-stage": {
+   "text": "34.4% of 2000, 0.2 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second C7 replayed two-stage": {
+   "text": "69.6% of 2000, 0.6 standard errors",
+   "what": "the separate program",
+   "file": "dependence/independent.json"
+  },
+  "second agreement": {
+   "text": "1.1",
+   "what": "largest difference of the seven that agree, standard errors",
+   "file": "dependence/independent.json"
+  },
+  "further runs": {
+   "text": "80.6% (6446 of 8000)",
+   "what": "further runs of the cell that disagreed",
+   "file": "dependence/recheck.json"
+  },
+  "one run": {
+   "text": "analysis independent, area_nm2 9.9788, low_nm2 8.3698, high_nm2 11.7376, true_area_nm2 8.284, fitted_energy_kBT 22.67402, midpoint_mN_m 9.44512, run_seed 9311043615364234125; analysis replayed, area_nm2 9.9788, low_nm2 6.9521, high_nm2 13.5829, true_area_nm2 8.284, fitted_energy_kBT 22.67402, midpoint_mN_m 9.44512, run_seed 9311043615364234125",
+   "what": "the run drawn in Figure 4",
+   "file": "report/data/04-one-run-intervals.csv"
+  },
+  "first 100 misses": {
+   "text": "23 and 5 of 100",
+   "what": "misses among the first stored runs of C6, two-stage",
+   "file": "dependence/runs.csv.gz"
+  },
+  "first 60 misses": {
+   "text": "18 and 4 of 60",
+   "what": "misses among the first stored runs of C6, two-stage",
+   "file": "dependence/runs.csv.gz"
+  },
+  "batch main 0 main broad m=5 rho=0.0 independent": {
+   "text": "94.7% held (1894 of 2000), nine in ten 3.65, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 0 main broad m=5 rho=0.0 known": {
+   "text": "94.7% held (1894 of 2000), nine in ten 3.65, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 0 main broad m=5 rho=0.0 estimated": {
+   "text": "96.2% held (1923 of 2000), nine in ten 3.95, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 0 main broad m=5 rho=0.0 replayed": {
+   "text": "94.9% held (1898 of 2000), nine in ten 3.93, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 1 main two-stage m=5 rho=0.0 independent": {
+   "text": "95.5% held (1910 of 2000), nine in ten 3.11, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 1 main two-stage m=5 rho=0.0 known": {
+   "text": "95.5% held (1910 of 2000), nine in ten 3.11, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 1 main two-stage m=5 rho=0.0 estimated": {
+   "text": "96.7% held (1934 of 2000), nine in ten 3.35, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 1 main two-stage m=5 rho=0.0 replayed": {
+   "text": "95.8% held (1916 of 2000), nine in ten 3.38, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 2 main narrow m=5 rho=0.0 independent": {
+   "text": "74.5% held (1489 of 2000), no interval 22.9% (458 of 2000), excludes zero 12.5%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 2 main narrow m=5 rho=0.0 known": {
+   "text": "74.5% held (1489 of 2000), no interval 22.9% (458 of 2000), excludes zero 12.5%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 2 main narrow m=5 rho=0.0 estimated": {
+   "text": "75.0% held (1500 of 2000), no interval 22.9% (458 of 2000), excludes zero 11.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 2 main narrow m=5 rho=0.0 replayed": {
+   "text": "16.4% held (328 of 2000), no interval 81.2% (1623 of 2000), excludes zero 11.3%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 3 main broad m=5 rho=0.02 independent": {
+   "text": "94.1% held (1881 of 2000), nine in ten 3.67, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 3 main broad m=5 rho=0.02 known": {
+   "text": "95.1% held (1902 of 2000), nine in ten 3.80, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 3 main broad m=5 rho=0.02 estimated": {
+   "text": "96.0% held (1920 of 2000), nine in ten 4.07, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 3 main broad m=5 rho=0.02 replayed": {
+   "text": "95.4% held (1907 of 2000), nine in ten 4.11, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 4 main two-stage m=5 rho=0.02 independent": {
+   "text": "93.8% held (1875 of 2000), nine in ten 3.15, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 4 main two-stage m=5 rho=0.02 known": {
+   "text": "94.9% held (1897 of 2000), nine in ten 3.26, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 4 main two-stage m=5 rho=0.02 estimated": {
+   "text": "95.8% held (1916 of 2000), nine in ten 3.48, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 4 main two-stage m=5 rho=0.02 replayed": {
+   "text": "95.3% held (1905 of 2000), nine in ten 3.50, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 5 main narrow m=5 rho=0.02 independent": {
+   "text": "70.0% held (1400 of 2000), no interval 27.0% (539 of 2000), excludes zero 13.5%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 5 main narrow m=5 rho=0.02 known": {
+   "text": "70.1% held (1402 of 2000), no interval 27.3% (546 of 2000), excludes zero 12.4%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 5 main narrow m=5 rho=0.02 estimated": {
+   "text": "70.8% held (1415 of 2000), no interval 27.0% (539 of 2000), excludes zero 11.5%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 5 main narrow m=5 rho=0.02 replayed": {
+   "text": "15.1% held (302 of 2000), no interval 82.5% (1650 of 2000), excludes zero 11.1%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 6 main broad m=5 rho=0.1 independent": {
+   "text": "90.5% held (1809 of 2000), nine in ten 3.81, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 6 main broad m=5 rho=0.1 known": {
+   "text": "94.5% held (1890 of 2000), nine in ten 4.27, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 6 main broad m=5 rho=0.1 estimated": {
+   "text": "95.1% held (1902 of 2000), nine in ten 4.71, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 6 main broad m=5 rho=0.1 replayed": {
+   "text": "95.0% held (1899 of 2000), nine in ten 4.78, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 7 main two-stage m=5 rho=0.1 independent": {
+   "text": "90.2% held (1803 of 2000), nine in ten 3.21, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 7 main two-stage m=5 rho=0.1 known": {
+   "text": "94.7% held (1893 of 2000), nine in ten 3.66, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 7 main two-stage m=5 rho=0.1 estimated": {
+   "text": "94.8% held (1896 of 2000), nine in ten 3.96, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 7 main two-stage m=5 rho=0.1 replayed": {
+   "text": "94.6% held (1891 of 2000), nine in ten 4.07, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 8 main narrow m=5 rho=0.1 independent": {
+   "text": "67.2% held (1343 of 2000), no interval 28.1% (562 of 2000), excludes zero 17.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 8 main narrow m=5 rho=0.1 known": {
+   "text": "67.1% held (1342 of 2000), no interval 30.2% (603 of 2000), excludes zero 10.5%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 8 main narrow m=5 rho=0.1 estimated": {
+   "text": "69.2% held (1383 of 2000), no interval 28.1% (562 of 2000), excludes zero 10.3%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 8 main narrow m=5 rho=0.1 replayed": {
+   "text": "13.7% held (274 of 2000), no interval 83.7% (1673 of 2000), excludes zero 10.1%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 9 main broad m=10 rho=0.0 independent": {
+   "text": "95.0% held (1899 of 2000), nine in ten 3.67, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 9 main broad m=10 rho=0.0 known": {
+   "text": "95.0% held (1899 of 2000), nine in ten 3.67, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 9 main broad m=10 rho=0.0 estimated": {
+   "text": "97.1% held (1942 of 2000), nine in ten 4.28, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 9 main broad m=10 rho=0.0 replayed": {
+   "text": "95.5% held (1909 of 2000), nine in ten 4.16, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 10 main two-stage m=10 rho=0.0 independent": {
+   "text": "94.4% held (1887 of 2000), nine in ten 3.14, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 10 main two-stage m=10 rho=0.0 known": {
+   "text": "94.4% held (1887 of 2000), nine in ten 3.14, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 10 main two-stage m=10 rho=0.0 estimated": {
+   "text": "96.3% held (1926 of 2000), nine in ten 3.59, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 10 main two-stage m=10 rho=0.0 replayed": {
+   "text": "94.9% held (1897 of 2000), nine in ten 3.55, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 11 main narrow m=10 rho=0.0 independent": {
+   "text": "72.8% held (1456 of 2000), no interval 24.7% (494 of 2000), excludes zero 12.7%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 11 main narrow m=10 rho=0.0 known": {
+   "text": "72.8% held (1456 of 2000), no interval 24.7% (494 of 2000), excludes zero 12.7%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 11 main narrow m=10 rho=0.0 estimated": {
+   "text": "73.6% held (1472 of 2000), no interval 24.7% (494 of 2000), excludes zero 10.6%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 11 main narrow m=10 rho=0.0 replayed": {
+   "text": "15.4% held (307 of 2000), no interval 82.6% (1652 of 2000), excludes zero 11.2%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 12 main broad m=10 rho=0.02 independent": {
+   "text": "92.6% held (1852 of 2000), nine in ten 3.73, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 12 main broad m=10 rho=0.02 known": {
+   "text": "94.6% held (1891 of 2000), nine in ten 3.98, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 12 main broad m=10 rho=0.02 estimated": {
+   "text": "96.1% held (1922 of 2000), nine in ten 4.63, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 12 main broad m=10 rho=0.02 replayed": {
+   "text": "94.5% held (1890 of 2000), nine in ten 4.50, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 13 main two-stage m=10 rho=0.02 independent": {
+   "text": "92.3% held (1846 of 2000), nine in ten 3.18, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 13 main two-stage m=10 rho=0.02 known": {
+   "text": "94.3% held (1886 of 2000), nine in ten 3.44, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 13 main two-stage m=10 rho=0.02 estimated": {
+   "text": "95.5% held (1909 of 2000), nine in ten 3.91, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 13 main two-stage m=10 rho=0.02 replayed": {
+   "text": "94.5% held (1889 of 2000), nine in ten 3.90, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 14 main narrow m=10 rho=0.02 independent": {
+   "text": "71.7% held (1434 of 2000), no interval 24.5% (489 of 2000), excludes zero 15.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 14 main narrow m=10 rho=0.02 known": {
+   "text": "72.1% held (1441 of 2000), no interval 25.0% (499 of 2000), excludes zero 12.4%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 14 main narrow m=10 rho=0.02 estimated": {
+   "text": "72.9% held (1458 of 2000), no interval 24.5% (489 of 2000), excludes zero 11.1%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 14 main narrow m=10 rho=0.02 replayed": {
+   "text": "15.0% held (299 of 2000), no interval 82.0% (1640 of 2000), excludes zero 11.2%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 15 main broad m=10 rho=0.1 independent": {
+   "text": "83.7% held (1674 of 2000), nine in ten 3.96, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 15 main broad m=10 rho=0.1 known": {
+   "text": "95.4% held (1908 of 2000), nine in ten 4.93, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 15 main broad m=10 rho=0.1 estimated": {
+   "text": "95.2% held (1903 of 2000), nine in ten 6.08, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 15 main broad m=10 rho=0.1 replayed": {
+   "text": "94.9% held (1898 of 2000), nine in ten 6.18, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 16 main two-stage m=10 rho=0.1 independent": {
+   "text": "85.9% held (1717 of 2000), nine in ten 3.32, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 16 main two-stage m=10 rho=0.1 known": {
+   "text": "95.0% held (1900 of 2000), nine in ten 4.28, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 16 main two-stage m=10 rho=0.1 estimated": {
+   "text": "95.8% held (1915 of 2000), nine in ten 5.06, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 16 main two-stage m=10 rho=0.1 replayed": {
+   "text": "95.5% held (1910 of 2000), nine in ten 5.16, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 17 main narrow m=10 rho=0.1 independent": {
+   "text": "61.2% held (1224 of 2000), no interval 29.9% (598 of 2000), excludes zero 19.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 17 main narrow m=10 rho=0.1 known": {
+   "text": "64.1% held (1282 of 2000), no interval 33.1% (662 of 2000), excludes zero 9.5%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 17 main narrow m=10 rho=0.1 estimated": {
+   "text": "68.0% held (1360 of 2000), no interval 29.9% (598 of 2000), excludes zero 8.4%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 17 main narrow m=10 rho=0.1 replayed": {
+   "text": "12.2% held (244 of 2000), no interval 85.4% (1708 of 2000), excludes zero 7.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 18 main broad m=0 rho=0.0 independent": {
+   "text": "94.4% held (1888 of 2000), nine in ten 3.66, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 18 main broad m=0 rho=0.0 known": {
+   "text": "94.4% held (1888 of 2000), nine in ten 3.66, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 18 main broad m=0 rho=0.0 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 18 main broad m=0 rho=0.0 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 18 main broad m=0 rho=0.0 scatter": {
+   "text": "99.9% held (1998 of 2000), nine in ten 7.09, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 19 main two-stage m=0 rho=0.0 independent": {
+   "text": "94.8% held (1895 of 2000), nine in ten 3.10, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 19 main two-stage m=0 rho=0.0 known": {
+   "text": "94.8% held (1895 of 2000), nine in ten 3.10, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 19 main two-stage m=0 rho=0.0 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 19 main two-stage m=0 rho=0.0 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 19 main two-stage m=0 rho=0.0 scatter": {
+   "text": "98.9% held (1978 of 2000), nine in ten 4.31, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 20 main narrow m=0 rho=0.0 independent": {
+   "text": "73.6% held (1471 of 2000), no interval 23.8% (475 of 2000), excludes zero 13.8%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 20 main narrow m=0 rho=0.0 known": {
+   "text": "73.6% held (1471 of 2000), no interval 23.8% (475 of 2000), excludes zero 13.8%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 20 main narrow m=0 rho=0.0 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 20 main narrow m=0 rho=0.0 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 20 main narrow m=0 rho=0.0 scatter": {
+   "text": "75.6% held (1511 of 2000), no interval 24.2% (483 of 2000), excludes zero 5.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 21 main broad m=0 rho=0.02 independent": {
+   "text": "81.5% held (1629 of 2000), nine in ten 3.99, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 21 main broad m=0 rho=0.02 known": {
+   "text": "95.0% held (1900 of 2000), nine in ten 5.52, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 21 main broad m=0 rho=0.02 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 21 main broad m=0 rho=0.02 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 21 main broad m=0 rho=0.02 scatter": {
+   "text": "99.3% held (1986 of 2000), nine in ten 9.86, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 22 main two-stage m=0 rho=0.02 independent": {
+   "text": "84.7% held (1694 of 2000), nine in ten 3.32, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 22 main two-stage m=0 rho=0.02 known": {
+   "text": "94.8% held (1896 of 2000), nine in ten 4.31, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 22 main two-stage m=0 rho=0.02 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 22 main two-stage m=0 rho=0.02 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 22 main two-stage m=0 rho=0.02 scatter": {
+   "text": "96.3% held (1925 of 2000), nine in ten 5.56, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 23 main narrow m=0 rho=0.02 independent": {
+   "text": "62.0% held (1240 of 2000), no interval 29.2% (584 of 2000), excludes zero 21.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 23 main narrow m=0 rho=0.02 known": {
+   "text": "66.6% held (1331 of 2000), no interval 30.6% (611 of 2000), excludes zero 7.8%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 23 main narrow m=0 rho=0.02 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 23 main narrow m=0 rho=0.02 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 23 main narrow m=0 rho=0.02 scatter": {
+   "text": "67.5% held (1350 of 2000), no interval 30.5% (610 of 2000), excludes zero 5.3%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 24 main broad m=0 rho=0.1 independent": {
+   "text": "54.6% held (1091 of 2000), nine in ten 5.32, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 24 main broad m=0 rho=0.1 known": {
+   "text": "94.3% held (1885 of 2000), nine in ten 10.37, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 24 main broad m=0 rho=0.1 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 24 main broad m=0 rho=0.1 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 24 main broad m=0 rho=0.1 scatter": {
+   "text": "97.8% held (1956 of 2000), nine in ten 19.42, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 25 main two-stage m=0 rho=0.1 independent": {
+   "text": "61.7% held (1233 of 2000), nine in ten 3.87, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 25 main two-stage m=0 rho=0.1 known": {
+   "text": "94.9% held (1897 of 2000), nine in ten 7.03, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 25 main two-stage m=0 rho=0.1 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 25 main two-stage m=0 rho=0.1 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 25 main two-stage m=0 rho=0.1 scatter": {
+   "text": "93.1% held (1861 of 2000), nine in ten 8.66, no interval 0.0% (0 of 2000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 26 main narrow m=0 rho=0.1 independent": {
+   "text": "38.9% held (777 of 2000), no interval 39.8% (795 of 2000), excludes zero 30.6%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 26 main narrow m=0 rho=0.1 known": {
+   "text": "53.7% held (1073 of 2000), no interval 44.1% (882 of 2000), excludes zero 5.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 26 main narrow m=0 rho=0.1 estimated": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 26 main narrow m=0 rho=0.1 replayed": {
+   "text": "0.0% held (0 of 2000), no interval 100.0% (2000 of 2000), excludes zero 0.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch main 26 main narrow m=0 rho=0.1 scatter": {
+   "text": "54.5% held (1090 of 2000), no interval 43.9% (878 of 2000), excludes zero 3.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 0 second stage held in the replay two-stage m=10 rho=0.0 replayed": {
+   "text": "95.9% held (959 of 1000), nine in ten 3.48, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 0 second stage held in the replay two-stage m=10 rho=0.0 held": {
+   "text": "95.7% held (957 of 1000), nine in ten 3.46, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 1 another run's pilot wrong pilot m=10 rho=0.0 independent": {
+   "text": "94.0% held (940 of 1000), nine in ten 4.96, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 1 another run's pilot wrong pilot m=10 rho=0.0 known": {
+   "text": "94.0% held (940 of 1000), nine in ten 4.96, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 1 another run's pilot wrong pilot m=10 rho=0.0 estimated": {
+   "text": "96.5% held (965 of 1000), nine in ten 6.10, no interval 0.6% (6 of 1000), excludes zero 99.4%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 1 another run's pilot wrong pilot m=10 rho=0.0 replayed": {
+   "text": "94.1% held (941 of 1000), nine in ten 5.49, no interval 0.6% (6 of 1000), excludes zero 99.4%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 2 midpoint moves 0.5 between stages two-stage m=10 rho=0.0 independent": {
+   "text": "94.4% held (944 of 1000), nine in ten 3.17, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 2 midpoint moves 0.5 between stages two-stage m=10 rho=0.0 known": {
+   "text": "94.4% held (944 of 1000), nine in ten 3.17, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 2 midpoint moves 0.5 between stages two-stage m=10 rho=0.0 estimated": {
+   "text": "97.0% held (970 of 1000), nine in ten 3.63, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 2 midpoint moves 0.5 between stages two-stage m=10 rho=0.0 replayed": {
+   "text": "95.1% held (951 of 1000), nine in ten 3.58, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 3 any current counts as open broad m=10 rho=0.0 independent": {
+   "text": "97.0% held (970 of 1000), nine in ten 2.16, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 3 any current counts as open broad m=10 rho=0.0 known": {
+   "text": "97.0% held (970 of 1000), nine in ten 2.16, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 3 any current counts as open broad m=10 rho=0.0 estimated": {
+   "text": "97.7% held (977 of 1000), nine in ten 2.42, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 3 any current counts as open broad m=10 rho=0.0 replayed": {
+   "text": "97.0% held (970 of 1000), nine in ten 2.27, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 4 zero area broad m=10 rho=0.0 independent": {
+   "text": "45.9% held (917 of 2000), no interval 51.4% (1027 of 2000), excludes zero 2.8%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 4 zero area broad m=10 rho=0.0 known": {
+   "text": "45.9% held (917 of 2000), no interval 51.4% (1027 of 2000), excludes zero 2.8%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 4 zero area broad m=10 rho=0.0 estimated": {
+   "text": "47.1% held (942 of 2000), no interval 51.4% (1027 of 2000), excludes zero 1.6%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 4 zero area broad m=10 rho=0.0 replayed": {
+   "text": "2.2% held (44 of 2000), no interval 95.4% (1907 of 2000), excludes zero 2.5%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 5 any current counts as open two-stage m=10 rho=0.0 independent": {
+   "text": "96.3% held (963 of 1000), nine in ten 1.09, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 5 any current counts as open two-stage m=10 rho=0.0 known": {
+   "text": "96.3% held (963 of 1000), nine in ten 1.09, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 5 any current counts as open two-stage m=10 rho=0.0 estimated": {
+   "text": "97.9% held (979 of 1000), nine in ten 1.23, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 5 any current counts as open two-stage m=10 rho=0.0 replayed": {
+   "text": "96.7% held (967 of 1000), nine in ten 1.21, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 6 zero area two-stage m=10 rho=0.0 independent": {
+   "text": "50.4% held (1008 of 2000), no interval 45.7% (914 of 2000), excludes zero 3.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 6 zero area two-stage m=10 rho=0.0 known": {
+   "text": "50.4% held (1008 of 2000), no interval 45.7% (914 of 2000), excludes zero 3.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 6 zero area two-stage m=10 rho=0.0 estimated": {
+   "text": "51.3% held (1026 of 2000), no interval 45.7% (914 of 2000), excludes zero 3.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 6 zero area two-stage m=10 rho=0.0 replayed": {
+   "text": "4.1% held (81 of 2000), no interval 92.8% (1855 of 2000), excludes zero 3.2%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 7 second stage held in the replay two-stage m=10 rho=0.1 replayed": {
+   "text": "93.8% held (938 of 1000), nine in ten 5.06, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 7 second stage held in the replay two-stage m=10 rho=0.1 held": {
+   "text": "94.2% held (942 of 1000), nine in ten 5.14, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 8 another run's pilot wrong pilot m=10 rho=0.1 independent": {
+   "text": "84.8% held (848 of 1000), nine in ten 5.19, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 8 another run's pilot wrong pilot m=10 rho=0.1 known": {
+   "text": "95.1% held (951 of 1000), nine in ten 6.69, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 8 another run's pilot wrong pilot m=10 rho=0.1 estimated": {
+   "text": "94.9% held (949 of 1000), nine in ten 8.46, no interval 1.1% (11 of 1000), excludes zero 98.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 8 another run's pilot wrong pilot m=10 rho=0.1 replayed": {
+   "text": "92.4% held (924 of 1000), nine in ten 8.21, no interval 2.0% (20 of 1000), excludes zero 98.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 9 midpoint moves 0.5 between stages two-stage m=10 rho=0.1 independent": {
+   "text": "83.6% held (836 of 1000), nine in ten 3.40, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 9 midpoint moves 0.5 between stages two-stage m=10 rho=0.1 known": {
+   "text": "94.1% held (941 of 1000), nine in ten 4.44, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 9 midpoint moves 0.5 between stages two-stage m=10 rho=0.1 estimated": {
+   "text": "95.5% held (955 of 1000), nine in ten 5.21, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 9 midpoint moves 0.5 between stages two-stage m=10 rho=0.1 replayed": {
+   "text": "95.1% held (951 of 1000), nine in ten 5.27, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 10 any current counts as open broad m=10 rho=0.1 independent": {
+   "text": "86.0% held (860 of 1000), nine in ten 2.18, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 10 any current counts as open broad m=10 rho=0.1 known": {
+   "text": "96.0% held (960 of 1000), nine in ten 2.88, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 10 any current counts as open broad m=10 rho=0.1 estimated": {
+   "text": "96.7% held (967 of 1000), nine in ten 3.24, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 10 any current counts as open broad m=10 rho=0.1 replayed": {
+   "text": "96.3% held (963 of 1000), nine in ten 3.35, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 11 zero area broad m=10 rho=0.1 independent": {
+   "text": "41.7% held (834 of 2000), no interval 52.4% (1048 of 2000), excludes zero 5.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 11 zero area broad m=10 rho=0.1 known": {
+   "text": "45.5% held (910 of 2000), no interval 52.7% (1054 of 2000), excludes zero 1.8%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 11 zero area broad m=10 rho=0.1 estimated": {
+   "text": "46.0% held (920 of 2000), no interval 52.4% (1048 of 2000), excludes zero 1.6%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 11 zero area broad m=10 rho=0.1 replayed": {
+   "text": "2.4% held (48 of 2000), no interval 96.3% (1925 of 2000), excludes zero 1.4%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 12 any current counts as open two-stage m=10 rho=0.1 independent": {
+   "text": "86.2% held (862 of 1000), nine in ten 1.16, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 12 any current counts as open two-stage m=10 rho=0.1 known": {
+   "text": "96.3% held (963 of 1000), nine in ten 1.56, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 12 any current counts as open two-stage m=10 rho=0.1 estimated": {
+   "text": "96.5% held (965 of 1000), nine in ten 1.73, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 12 any current counts as open two-stage m=10 rho=0.1 replayed": {
+   "text": "96.2% held (962 of 1000), nine in ten 1.76, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 13 zero area two-stage m=10 rho=0.1 independent": {
+   "text": "43.3% held (866 of 2000), no interval 45.9% (917 of 2000), excludes zero 10.9%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 13 zero area two-stage m=10 rho=0.1 known": {
+   "text": "49.2% held (984 of 2000), no interval 46.5% (930 of 2000), excludes zero 4.3%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 13 zero area two-stage m=10 rho=0.1 estimated": {
+   "text": "49.9% held (998 of 2000), no interval 45.9% (917 of 2000), excludes zero 4.3%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 13 zero area two-stage m=10 rho=0.1 replayed": {
+   "text": "4.5% held (89 of 2000), no interval 91.9% (1838 of 2000), excludes zero 3.7%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 14 only full current counts broad m=10 rho=0.1 independent": {
+   "text": "84.3% held (843 of 1000), nine in ten 3.19, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 14 only full current counts broad m=10 rho=0.1 known": {
+   "text": "95.1% held (951 of 1000), nine in ten 4.06, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 14 only full current counts broad m=10 rho=0.1 estimated": {
+   "text": "95.8% held (958 of 1000), nine in ten 4.81, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 14 only full current counts broad m=10 rho=0.1 replayed": {
+   "text": "95.1% held (951 of 1000), nine in ten 4.88, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 15 half the area broad m=10 rho=0.1 independent": {
+   "text": "83.6% held (836 of 1000), nine in ten 1.66, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 15 half the area broad m=10 rho=0.1 known": {
+   "text": "94.9% held (949 of 1000), nine in ten 2.13, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 15 half the area broad m=10 rho=0.1 estimated": {
+   "text": "94.0% held (940 of 1000), nine in ten 2.45, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 15 half the area broad m=10 rho=0.1 replayed": {
+   "text": "93.7% held (937 of 1000), nine in ten 2.51, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 16 twice the area broad m=10 rho=0.1 independent": {
+   "text": "83.4% held (834 of 1000), nine in ten 12.93, no interval 0.9% (9 of 1000), excludes zero 99.1%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 16 twice the area broad m=10 rho=0.1 known": {
+   "text": "93.4% held (934 of 1000), nine in ten 15.96, no interval 0.9% (9 of 1000), excludes zero 99.1%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 16 twice the area broad m=10 rho=0.1 estimated": {
+   "text": "95.4% held (954 of 1000), nine in ten 21.94, no interval 0.9% (9 of 1000), excludes zero 99.1%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 16 twice the area broad m=10 rho=0.1 replayed": {
+   "text": "78.6% held (786 of 1000), no interval 18.6% (186 of 1000), excludes zero 81.4%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 17 one batch labelled as several broad m=0 rho=0.02 independent": {
+   "text": "83.4% held (834 of 1000), nine in ten 3.97, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 17 one batch labelled as several broad m=0 rho=0.02 known": {
+   "text": "86.5% held (865 of 1000), nine in ten 4.23, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 17 one batch labelled as several broad m=0 rho=0.02 estimated": {
+   "text": "87.8% held (878 of 1000), nine in ten 4.59, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 17 one batch labelled as several broad m=0 rho=0.02 replayed": {
+   "text": "84.8% held (848 of 1000), nine in ten 4.35, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 18 one batch labelled as several broad m=0 rho=0.1 independent": {
+   "text": "55.5% held (555 of 1000), nine in ten 5.23, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 18 one batch labelled as several broad m=0 rho=0.1 known": {
+   "text": "71.0% held (710 of 1000), nine in ten 6.22, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 18 one batch labelled as several broad m=0 rho=0.1 estimated": {
+   "text": "62.2% held (622 of 1000), nine in ten 6.31, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 18 one batch labelled as several broad m=0 rho=0.1 replayed": {
+   "text": "58.8% held (588 of 1000), nine in ten 5.74, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 19 only full current counts two-stage m=10 rho=0.1 independent": {
+   "text": "84.0% held (840 of 1000), nine in ten 2.76, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 19 only full current counts two-stage m=10 rho=0.1 known": {
+   "text": "95.5% held (955 of 1000), nine in ten 3.56, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 19 only full current counts two-stage m=10 rho=0.1 estimated": {
+   "text": "94.7% held (947 of 1000), nine in ten 4.10, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 19 only full current counts two-stage m=10 rho=0.1 replayed": {
+   "text": "94.4% held (944 of 1000), nine in ten 4.13, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 20 half the area two-stage m=10 rho=0.1 independent": {
+   "text": "85.3% held (853 of 1000), nine in ten 1.57, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 20 half the area two-stage m=10 rho=0.1 known": {
+   "text": "94.9% held (949 of 1000), nine in ten 2.02, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 20 half the area two-stage m=10 rho=0.1 estimated": {
+   "text": "94.9% held (949 of 1000), nine in ten 2.35, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 20 half the area two-stage m=10 rho=0.1 replayed": {
+   "text": "93.8% held (938 of 1000), nine in ten 2.38, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 21 twice the area two-stage m=10 rho=0.1 independent": {
+   "text": "84.0% held (840 of 1000), nine in ten 8.18, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 21 twice the area two-stage m=10 rho=0.1 known": {
+   "text": "95.2% held (952 of 1000), nine in ten 10.10, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 21 twice the area two-stage m=10 rho=0.1 estimated": {
+   "text": "95.0% held (950 of 1000), nine in ten 12.63, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 21 twice the area two-stage m=10 rho=0.1 replayed": {
+   "text": "93.9% held (939 of 1000), nine in ten 12.87, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 22 one batch labelled as several two-stage m=0 rho=0.02 independent": {
+   "text": "84.2% held (842 of 1000), nine in ten 3.32, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 22 one batch labelled as several two-stage m=0 rho=0.02 known": {
+   "text": "87.1% held (871 of 1000), nine in ten 3.56, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 22 one batch labelled as several two-stage m=0 rho=0.02 estimated": {
+   "text": "88.2% held (882 of 1000), nine in ten 3.83, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 22 one batch labelled as several two-stage m=0 rho=0.02 replayed": {
+   "text": "84.9% held (849 of 1000), nine in ten 3.67, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 23 one batch labelled as several two-stage m=0 rho=0.1 independent": {
+   "text": "57.6% held (576 of 1000), nine in ten 3.96, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 23 one batch labelled as several two-stage m=0 rho=0.1 known": {
+   "text": "74.3% held (743 of 1000), nine in ten 4.88, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 23 one batch labelled as several two-stage m=0 rho=0.1 estimated": {
+   "text": "63.5% held (635 of 1000), nine in ten 4.69, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "batch controls 23 one batch labelled as several two-stage m=0 rho=0.1 replayed": {
+   "text": "59.7% held (597 of 1000), nine in ten 4.32, no interval 0.0% (0 of 1000), excludes zero 100.0%",
+   "what": "earlier batch study",
+   "file": "batches/results.json"
+  },
+  "archive broad": {
+   "text": "523 of 1000",
+   "what": "older runs recounted from their seeds",
+   "file": "batches/results.json"
+  },
+  "archive two-stage": {
+   "text": "583 of 1000",
+   "what": "older runs recounted from their seeds",
+   "file": "batches/results.json"
+  },
+  "batch width 0 m=5 rho=0.0 independent": {
+   "text": "-0.54 (-0.60 to -0.50)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 1 m=5 rho=0.0 known": {
+   "text": "-0.54 (-0.60 to -0.50)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 3 m=5 rho=0.0 replayed": {
+   "text": "-0.55 (-0.61 to -0.49)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 5 m=5 rho=0.02 known": {
+   "text": "-0.54 (-0.58 to -0.48)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 7 m=5 rho=0.02 replayed": {
+   "text": "-0.61 (-0.67 to -0.54)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 9 m=5 rho=0.1 known": {
+   "text": "-0.62 (-0.67 to -0.55)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 10 m=5 rho=0.1 estimated": {
+   "text": "-0.75 (-0.82 to -0.67)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 11 m=5 rho=0.1 replayed": {
+   "text": "-0.71 (-0.80 to -0.61)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 12 m=10 rho=0.0 independent": {
+   "text": "-0.53 (-0.58 to -0.49)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 13 m=10 rho=0.0 known": {
+   "text": "-0.53 (-0.58 to -0.49)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 15 m=10 rho=0.0 replayed": {
+   "text": "-0.61 (-0.70 to -0.53)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 17 m=10 rho=0.02 known": {
+   "text": "-0.54 (-0.60 to -0.48)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 19 m=10 rho=0.02 replayed": {
+   "text": "-0.60 (-0.70 to -0.49)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 21 m=10 rho=0.1 known": {
+   "text": "-0.65 (-0.73 to -0.57)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 22 m=10 rho=0.1 estimated": {
+   "text": "-1.01 (-1.11 to -0.90)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 23 m=10 rho=0.1 replayed": {
+   "text": "-1.02 (-1.22 to -0.89)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 24 m=0 rho=0.0 independent": {
+   "text": "-0.55 (-0.60 to -0.51)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 25 m=0 rho=0.0 known": {
+   "text": "-0.55 (-0.60 to -0.51)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 30 m=0 rho=0.02 known": {
+   "text": "-1.21 (-1.31 to -1.10)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "batch width 35 m=0 rho=0.1 known": {
+   "text": "-3.34 (-3.75 to -3.02)",
+   "what": "two-stage minus broad, nine-in-ten width, nm²",
+   "file": "batches/results.json"
+  },
+  "plan span": {
+   "text": "3.65, no estimate 0.0%, 0 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "plan below": {
+   "text": "not reached, no estimate 33.6%, 671 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "plan above": {
+   "text": "not reached, no estimate 31.7%, 633 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "plan narrow": {
+   "text": "not reached, no estimate 23.1%, 461 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "plan broad": {
+   "text": "3.64, no estimate 0.0%, 0 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "plan two-stage": {
+   "text": "3.11, no estimate 0.0%, 0 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "plan oracle": {
+   "text": "2.97, no estimate 0.0%, 0 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "plan wrong pilot": {
+   "text": "4.97, no estimate 0.0%, 0 of 2000",
+   "what": "nine-in-ten width (nm²) and runs without estimate",
+   "file": "planner/results.json"
+  },
+  "pilot gain independent": {
+   "text": "0.52",
+   "what": "two-stage narrower than broad, nm²",
+   "file": "planner/results.json"
+  },
+  "pilot gain half area": {
+   "text": "0.10",
+   "what": "the same at half the area",
+   "file": "planner/results.json"
+  },
+  "partly open scan 0": {
+   "text": "2.00 (1.23 to 2.79)",
+   "what": "area of one scan of a channel with a partly open state, nm²",
+   "file": "designs.py"
+  },
+  "partly open scan 1": {
+   "text": "6.47 (5.03 to 8.08)",
+   "what": "area of one scan of a channel with a partly open state, nm²",
+   "file": "designs.py"
+  }
+ },
+ "settings": [
+  "95",
+  "540",
+  "8.28",
+  "2048",
+  "2,048",
+  "199",
+  "64",
+  "32",
+  "20",
+  "7",
+  "6",
+  "12",
+  "9",
+  "5",
+  "10",
+  "100",
+  "60",
+  "50",
+  "90",
+  "450",
+  "13",
+  "14",
+  "8",
+  "1",
+  "2",
+  "3",
+  "4",
+  "0",
+  "93",
+  "0.15",
+  "1.9",
+  "0.1",
+  "0.02",
+  "½",
+  "0.5",
+  "300",
+  "6.5",
+  "2000",
+  "1000",
+  "2,000",
+  "8000",
+  "113",
+  "525",
+  "540",
+  "1999",
+  "2207.01552",
+  "2022",
+  "10.1085",
+  "3.13",
+  "3.14"
+ ]
+}

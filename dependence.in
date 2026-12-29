@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,"><title>Can a narrow interval be confidently wrong?</title>
+<style>
+:root{--bg:#fff;--ink:#17283f;--soft:#56626f;--line:#d5dce3;--a:#12685f;--b:#a63c0e;--warn:#fbe9dc;--ok:#e2f1ee}
+@media(prefers-color-scheme:dark){:root{--bg:#10151c;--ink:#e6ebf1;--soft:#a7b2be;--line:#33404e;--a:#6cc9bb;--b:#f09a76;--warn:#3d2417;--ok:#14312d}}
+*{box-sizing:border-box}body{font:17px/1.5 system-ui;color:var(--ink);background:var(--bg);margin:0 auto;max-width:1080px;padding:20px 16px 40px;overflow-wrap:break-word}
+h1{line-height:1.2;margin:.3em 0}h2{font-size:1.2rem;margin:1.6em 0 .3em}h3{margin:.2em 0;font-size:1.05rem}p{max-width:72ch}.soft{color:var(--soft);font-size:.9rem}a{color:var(--a)}
+.badge{display:inline-block;border:1px solid var(--soft);border-radius:4px;padding:0 .4em;font-size:.85rem}
+form{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:end}label{font-size:.95rem;min-width:0;max-width:100%}
+select,button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);border-radius:4px;padding:.35em .5em;max-width:100%}select{display:block}
+:focus-visible{outline:3px solid var(--b);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:14px}
+.card{border:1px solid var(--line);border-top:6px solid var(--b);border-radius:6px;padding:.6em .8em;background:var(--warn)}.card.ok{border-top-color:var(--a);background:var(--ok)}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:0 .8em;margin:.3em 0;font-variant-numeric:tabular-nums}.card dd{margin:0;font-weight:600}
+svg{display:block;width:100%;height:auto;background:var(--bg);border-radius:4px}svg text{fill:var(--soft);font-size:12px}
+table{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%}td,th{padding:.25em .4em;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:.88rem}
+tr.on td{font-weight:700}
+@media(max-width:420px){svg text{font-size:15px}.card dl{grid-template-columns:minmax(0,1fr)}.card dt{color:var(--soft)}}
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}
+table thead{display:none}table,tbody,tr,td{display:block;width:auto}tr{border-bottom:2px solid var(--line);padding:.4em 0}td{border:0;padding:0}td[data-h]::before{content:attr(data-h) ": ";color:var(--soft)}}
+</style></head><body>
+<h1>Can a narrow interval be confidently wrong?</h1>
+<noscript><p>This page needs JavaScript. The main result is in <a href="../article.md">the article</a>.</p></noscript>
+<p><span class="badge">Simulated data only</span> A two-state channel is recorded 540 times as open or closed. A 95% interval for its effective area should hold the true value in 95 of 100 experiments. Change how the records depend on each other and compare a fixed broad scan with a two-stage plan (90 pilot records, then 450 placed by them).</p>
+<p id="warn"></p>
+<form id="form">
+<label>How records depend on each other <select id="cond"></select></label>
+<label>Analysis <select id="method"></select></label>
+<button type="reset">Reset</button>
+<button type="button" id="save">Download these runs (CSV)</button>
+</form>
+<p id="about" class="soft" aria-live="polite"></p>
+<div class="grid" id="cards" aria-live="polite"></div>
+<p class="soft">Each line is one of the first 100 saved runs, drawn from the lower to the upper end of its interval. The upright line is the true area. A run that misses it is thick and marked with a square at its near end. The numbers beside the lines count all runs.</p>
+<h2>All conditions</h2>
+<p class="soft">Coverage counts a run without an interval as a miss. Its exact 95% binomial interval is in brackets. “Passes” needs at most 5% of runs without an interval, coverage of at least 93% and a bracket that contains 95%.</p>
+<table><thead><tr><th>Condition</th><th>Plan</th><th>Holds true area</th><th>No interval</th><th>Width reached by 9 in 10</th><th>Verdict</th><th>Dependence assumption met</th></tr></thead><tbody id="rows"></tbody></table>
+<h2>What each recommendation needs</h2>
+<p id="needs"></p>
+<p class="soft">A pass in one simulated condition is not a guarantee for another area, midpoint range or kind of dependence. The area is the slope of a fitted two-state curve, not a measured molecular size. <a href="decisions.csv">Decision table</a> · <a href="runs.csv.gz">every run</a> · <a href="../article.md">article</a> · <a href="../batches/index.html">earlier batch page</a></p>
+<script>
+const D=/*DATA*/null,$=i=>document.getElementById(i);
+const pc=v=>(100*v).toFixed(1)+'%',wd=v=>v===null?'not reached':v.toFixed(2)+' nm²';
+for(const c of D.cells)$('cond').add(new Option(c.id+': '+c.name,c.id,c.id==='C3',c.id==='C3'));
+for(const m in D.analysis)$('method').add(new Option(D.analysis[m],m,m==='independent',m==='independent'));
+function plot(list,area){
+ const W=340,H=282,hi=20,x=v=>10+(W-20)*Math.min(v,hi)/hi;
+ let s=`<svg viewBox="0 0 ${W} ${H}" role="img">`,missed=0;
+ list.forEach((r,i)=>{const y=6+i*2.35;if(!r){missed++;s+=`<text x="12" y="${y+3}">no interval</text>`;return}
+  const miss=r[0]>area||r[1]<area;if(miss)missed++;
+  s+=`<line x1="${x(r[0])}" x2="${x(r[1])}" y1="${y}" y2="${y}" style="stroke:var(${miss?'--b':'--a'})" stroke-width="${miss?2.2:1}"/>`;
+  if(miss)s+=`<rect x="${x(r[0]>area?r[0]:r[1])-2.5}" y="${y-2.5}" width="5" height="5" style="fill:var(--b)"/>`;
+  if(r[1]>hi)s+=`<text x="${W-9}" y="${y+4}">›</text>`});
+ s+=`<line x1="${x(area)}" x2="${x(area)}" y1="0" y2="244" style="stroke:var(--ink)" stroke-width="1.5"/>`;
+ for(const t of [0,5,10,15,20])s+=`<text x="${x(t)}" y="258" text-anchor="${t===0?'start':t===20?'end':'middle'}">${t}</text>`;
+ s+=`<text x="${W/2}" y="278" text-anchor="middle">effective area (nm²)</text></svg>`;
+ return [s,missed];
+}
+function draw(){
+ const c=D.cells.find(c=>c.id===$('cond').value),m=$('method').value;
+ $('about').textContent=(c.id==='C3'?'The two-stage independent-record value here is probably a high draw: 8000 further runs, made after the result, gave '+pc(D.recheck)+'. ':'')+(c.id==='C7'?'Two assumptions fail here: batches are linked, and the probability averaged over the wander is flatter than the two-state curve. ':'')+`Batches of ${c.m} records. Measured correlation of two records at the resting midpoint: ${c.correlation.within.toFixed(3)} in one batch, ${c.correlation.between.toFixed(3)} in two batches at one tension. ${c.formula} ${Object.entries(c.parameters).map(([k,v])=>k+' = '+v).join(', ')}`;
+ $('cards').innerHTML=Object.keys(D.plan).map(p=>{const s=c.plans[p][m],[svg,missed]=plot(c.shown[p][m],D.area);
+  return `<section class="card${s.verdict==='passes'?' ok':''}" id="card-${p}"><h3>${D.plan[p]}: ${D.word[s.verdict]}</h3><dl><dt>Holds true area</dt><dd>${pc(s.coverage.share)} (${pc(s.coverage.low)} to ${pc(s.coverage.high)}) of ${s.runs}</dd><dt>No interval</dt><dd>${s.failure.count} of ${s.runs}</dd><dt>Width reached by 9 in 10</dt><dd>${wd(s.width_nm2.q90)}</dd></dl>${svg.replace('role="img"',`role="img" aria-label="${missed} of the first ${c.shown[p][m].length} intervals miss the true area"`)}<p class="soft">${missed} of the ${c.shown[p][m].length} runs drawn miss.</p></section>`}).join('');
+ $('rows').innerHTML=D.cells.map(q=>Object.keys(D.plan).map(p=>{const s=q.plans[p][m];
+  return `<tr class="${q.id===c.id?'on':''}"><td data-h="Condition">${q.id}: ${q.name}</td><td data-h="Plan">${D.plan[p]}</td><td data-h="Holds true area">${pc(s.coverage.share)} [${pc(s.coverage.low)}, ${pc(s.coverage.high)}]</td><td data-h="No interval">${s.failure.count}/${s.runs}</td><td data-h="Width, 9 in 10">${wd(s.width_nm2.q90)}</td><td data-h="Verdict">${D.word[s.verdict]}</td><td data-h="Assumption met">${s.met}</td></tr>`}).join('')).join('');
+ const w=c.width[m],d=w.compared&&w.two_stage_minus_broad;
+ $('needs').textContent=`${D.analysis[m]} needs: ${D.needs[m]}. `+(d&&d.difference_nm2!==null?`In ${c.id} both plans pass, and two-stage minus broad width is ${d.difference_nm2.toFixed(2)} nm² (95% bootstrap ${d.low.toFixed(2)} to ${d.high.toFixed(2)}).`:`In ${c.id} the widths are not compared, because at least one plan does not pass.`);
+}
+const w=D.cells.find(c=>c.id==='C7').plans;
+$('warn').textContent=`Neither analysis is safe everywhere. In C7, where the midpoint wanders, batches are linked and the average curve is flatter, so both cover too little: batch-aware ${pc(w.broad.replayed.coverage.share)} (broad) and ${pc(w['two-stage'].replayed.coverage.share)} (two-stage).`;
+$('form').addEventListener('change',draw);
+$('form').addEventListener('reset',()=>setTimeout(draw,0));
+$('save').addEventListener('click',()=>{
+ const c=D.cells.find(c=>c.id===$('cond').value),m=$('method').value;
+ let t='condition,plan,analysis,run,low_nm2,high_nm2,true_area_nm2\n';
+ for(const p in D.plan)c.shown[p][m].forEach((r,i)=>t+=[c.id,p,m,i,r?r[0]:'',r?r[1]:'',D.area].join(',')+'\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/csv'}));a.download=`${c.id}-${m}.csv`;a.click();URL.revokeObjectURL(a.href);
+});
+draw();
+</script></body></html>

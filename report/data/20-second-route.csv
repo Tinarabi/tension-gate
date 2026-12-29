@@ -1,0 +1,10 @@
+condition,plan,analysis,study_percent,study_runs,separate_percent,separate_runs,difference_in_se
+C3,broad,independent,80.664,2048,80.4,2000,-0.212
+C3,broad,replayed,94.58,2048,94.3,2000,-0.389
+C3,two-stage,independent,83.545,2048,79.6,2000,-3.239
+C3,two-stage,replayed,95.557,2048,94.85,2000,-1.052
+C7,broad,independent,33.398,2048,34.15,2000,0.505
+C7,broad,replayed,69.629,2048,69.7,2000,0.049
+C7,two-stage,independent,34.131,2048,34.4,2000,0.18
+C7,two-stage,replayed,70.41,2048,69.55,2000,-0.597
+C3,two-stage,independent,80.575,8000,,,

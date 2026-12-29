@@ -1,0 +1,8 @@
+{
+ "condition": "C3",
+ "plan": "two-stage",
+ "analysis": "independent",
+ "first_seed": 7000000,
+ "runs": 8000,
+ "covered": 6446
+}
