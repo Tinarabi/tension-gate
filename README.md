@@ -1,8 +1,16 @@
-# Can a narrow interval be confidently wrong?
+**Statistical biophysics** · [Article](article.md) · [PDF](report/article.pdf) · [Figure data](report/data/) · [Download ZIP](https://github.com/Tinarabi/tension-gate/archive/refs/heads/main.zip)
 
-**Yes, when records remember each other and the analysis assumes they do not.** A simulated channel is recorded 540 times as open or closed, and a curve fit gives a 95% interval for its area.
+# When ion channel measurements share a history
+
+Simulated channel openings reveal how repeated measurements can make an estimate look more precise than it is. Each simulated trace records 540 open or closed states.
 
 ![Simulated 95% intervals for the same experiments analysed two ways. Counted as independent, many miss the true area](report/figures/a09-intervals.png)
+
+> **Try it yourself** · Extract the [ZIP](https://github.com/Tinarabi/tension-gate/archive/refs/heads/main.zip) and open `report/experiment.html` in a browser. Count the intervals that miss the true area. Compare the same experiments with and without a correction for shared batches.
+
+[Check the results](#check-the-results) · [Full report](report/report.pdf)
+
+## What the experiment shows
 
 In seven test conditions, kept unseen until the analysis was fixed, the interval that counts records as independent contains the true area in as few as 77.7% of runs when batches are independent of each other (fast and slow memory, two-stage plan). The interval that estimates the correlation from batches contains it there in 94.6 to 97.0% of runs. Eight of those twelve cells pass the rule fixed in advance and four are too wide by it. Where records are positively correlated, its median width and the width that nine runs in ten stay below are larger, though not in every run. When the midpoint wanders from batch to batch, which also flattens the average curve, the independent-record interval contains the true area in 33.4% of runs (broad scan) and the batch-aware interval in only 69.6% (broad) and 70.4% (two-stage).
 
@@ -30,17 +38,46 @@ An [earlier simulation](batches/index.html) used batches of 10. At a correlation
 - A simpler correction passed three of the six settings and was too wide in the rest.
 - With twice the area the broad scan gave no interval in 18.6% of 1000 runs and contained the true area in 78.6%. The two-stage plan contained it in 93.9%.
 
-## Run it
+## Check the results
+
+Use Python 3.13 from the repository root. Create a separate environment for the [pinned packages](requirements.txt). The interactive experiment runs without Python.
+
+```bash
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+export OPENBLAS_NUM_THREADS=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+<details>
+<summary>Windows Command Prompt</summary>
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate.bat
+python -m pip install -r requirements.txt
+set OPENBLAS_NUM_THREADS=1
+set PYTHONUTF8=1
+python report/quoted.py --check
+python -m unittest -q
+```
+
+</details>
+
+On Windows with Python 3.13, the reported values matched the saved results. **84 of 84 tests passed.**
+
+## Reproduce the analysis
+
+Run these commands in a fresh copy to keep the saved outputs intact.
 
 ```sh
-python3.13 -m venv .venv && . .venv/bin/activate
-python -m pip install -r requirements.txt
-python -m unittest            # all tests
 python phase4.py              # the test
 python report/figures.py      # the charts
 ```
 
-## What is where
+## Repository guide
 
 | Path | Content |
 |---|---|
